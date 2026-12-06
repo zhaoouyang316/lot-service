@@ -166,7 +166,7 @@ onMounted(async () => {
     <template #doc>
       <DocAlert
         title="【招聘】招聘管理"
-        url="https://doc.iocoder.cn/hrm/recruit/"
+        url="https://example.invalid/hrm/recruit/"
       />
     </template>
     <FormModal @success="handleRefresh" />

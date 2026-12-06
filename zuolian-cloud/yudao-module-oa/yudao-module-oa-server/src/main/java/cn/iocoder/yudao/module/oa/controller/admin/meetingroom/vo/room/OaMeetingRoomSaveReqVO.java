@@ -39,7 +39,7 @@ public class OaMeetingRoomSaveReqVO {
     @InEnum(value = OaMeetingRoomStatusEnum.class, message = "可用状态不正确")
     private Integer status;
 
-    @Schema(description = "会议室图片", example = "https://www.iocoder.cn/meeting-room.jpg")
+    @Schema(description = "会议室图片", example = "https://example.invalid/meeting-room.jpg")
     @Size(max = 1024, message = "会议室图片长度不能超过 {max} 个字符")
     private String picUrl;
 
@@ -76,7 +76,7 @@ public class OaMeetingRoomSaveReqVO {
     @Size(max = 200, message = "备注长度不能超过 {max} 个字符")
     private String remark;
 
-    @Schema(description = "附件地址列表", requiredMode = Schema.RequiredMode.REQUIRED, example = "[\"https://www.iocoder.cn/meeting.pdf\"]")
+    @Schema(description = "附件地址列表", requiredMode = Schema.RequiredMode.REQUIRED, example = "[\"https://example.invalid/meeting.pdf\"]")
     @NotNull(message = "附件地址列表不能为空")
     private List<@NotBlank(message = "附件地址列表不能为空") String> fileUrls;
 

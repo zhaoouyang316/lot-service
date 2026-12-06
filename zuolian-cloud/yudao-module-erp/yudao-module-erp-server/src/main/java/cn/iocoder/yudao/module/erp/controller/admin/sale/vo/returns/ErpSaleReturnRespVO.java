@@ -73,7 +73,7 @@ public class ErpSaleReturnRespVO {
     @Schema(description = "其它金额，单位：元", requiredMode = Schema.RequiredMode.REQUIRED, example = "7127")
     private BigDecimal otherPrice;
 
-    @Schema(description = "附件地址", example = "https://www.iocoder.cn")
+    @Schema(description = "附件地址", example = "https://example.invalid")
     @ExcelProperty("附件地址")
     private String fileUrl;
 

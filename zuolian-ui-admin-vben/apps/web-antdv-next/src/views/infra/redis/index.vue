@@ -32,8 +32,8 @@ onMounted(() => {
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="Redis 缓存" url="https://doc.iocoder.cn/redis-cache/" />
-      <DocAlert title="本地缓存" url="https://doc.iocoder.cn/local-cache/" />
+      <DocAlert title="Redis 缓存" url="https://example.invalid/redis-cache/" />
+      <DocAlert title="本地缓存" url="https://example.invalid/local-cache/" />
     </template>
 
     <Card title="Redis 概览">

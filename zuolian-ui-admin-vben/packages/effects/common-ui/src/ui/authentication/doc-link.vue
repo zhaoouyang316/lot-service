@@ -16,28 +16,28 @@ defineOptions({
 
     <div class="mt-4 flex w-full justify-between">
       <a
-        href="https://doc.iocoder.cn/"
+        href="https://example.invalid/"
         target="_blank"
         class="text-primary hover:text-primary/80 text-sm"
       >
         📚 开发指南
       </a>
       <a
-        href="https://doc.iocoder.cn/video/"
+        href="https://example.invalid/video/"
         target="_blank"
         class="text-primary hover:text-primary/80 text-sm"
       >
         🔥 视频教程
       </a>
       <a
-        href="https://www.iocoder.cn/Interview/good-collection/"
+        href="https://example.invalid/Interview/good-collection/"
         target="_blank"
         class="text-primary hover:text-primary/80 text-sm"
       >
         ⚡ 面试手册
       </a>
       <a
-        href="http://static.yudao.iocoder.cn/mp/xinyu370.jpeg"
+        href="http://example.invalid/mp/xinyu370.jpeg"
         target="_blank"
         class="text-primary hover:text-primary/80 text-sm"
       >

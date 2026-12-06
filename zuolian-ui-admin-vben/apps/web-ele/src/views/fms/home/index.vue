@@ -85,7 +85,7 @@ watch(accountSetId, init, { immediate: true });
   <Page>
     <DocAlert
       title="FMS 手册（功能开启）"
-      url="https://doc.iocoder.cn/fms/build/"
+      url="https://example.invalid/fms/build/"
     />
     <div class="flex flex-col gap-4">
       <FmsHomeShortcuts />

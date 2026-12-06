@@ -34,7 +34,7 @@ public class OaAnnouncementSaveReqVO {
     @Schema(description = "公告内容", example = "请各部门提前安排好假期值班工作。")
     private String content;
 
-    @Schema(description = "相关链接", example = "https://www.iocoder.cn")
+    @Schema(description = "相关链接", example = "https://example.invalid")
     @Size(max = 512, message = "相关链接长度不能超过 512 个字符")
     private String url;
 

@@ -95,7 +95,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【销售】销售订单、出库、退货"
-        url="https://doc.iocoder.cn/erp/sale/"
+        url="https://example.invalid/erp/sale/"
       />
     </template>
     <FormModal @success="handleRefresh" />

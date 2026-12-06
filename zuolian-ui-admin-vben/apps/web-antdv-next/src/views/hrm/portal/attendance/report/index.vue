@@ -142,7 +142,7 @@ onActivated(async () => {
     <template #doc>
       <DocAlert
         title="【考勤】考勤管理"
-        url="https://doc.iocoder.cn/hrm/attendance/"
+        url="https://example.invalid/hrm/attendance/"
       />
     </template>
     <Card title="考勤报表">

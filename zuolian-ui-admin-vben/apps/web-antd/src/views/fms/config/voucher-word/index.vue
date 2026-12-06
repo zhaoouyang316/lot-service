@@ -98,7 +98,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【设置】凭证字、常用摘要、凭证模板"
-        url="https://doc.iocoder.cn/fms/config/voucher/"
+        url="https://example.invalid/fms/config/voucher/"
       />
     </template>
     <FormModal @success="handleRefresh" />

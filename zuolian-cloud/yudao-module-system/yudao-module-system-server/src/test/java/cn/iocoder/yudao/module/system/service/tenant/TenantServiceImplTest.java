@@ -156,7 +156,7 @@ public class TenantServiceImplTest extends BaseDbUnitTest {
             o.setContactMobile("15601691300");
             o.setPackageId(100L);
             o.setStatus(randomCommonStatus());
-            o.setWebsites(singletonList("https://www.iocoder.cn"));
+            o.setWebsites(singletonList("https://example.invalid"));
             o.setUsername("yunai");
             o.setPassword("yuanma");
         }).setId(null); // 设置为 null，方便后面校验
@@ -335,11 +335,11 @@ public class TenantServiceImplTest extends BaseDbUnitTest {
     @Test
     public void testGetTenantByWebsite() {
         // mock 数据
-        TenantDO dbTenant = randomPojo(TenantDO.class, o -> o.setWebsites(singletonList("https://www.iocoder.cn")));
+        TenantDO dbTenant = randomPojo(TenantDO.class, o -> o.setWebsites(singletonList("https://example.invalid")));
         tenantMapper.insert(dbTenant);// @Sql: 先插入出一条存在的数据
 
         // 调用
-        TenantDO result = tenantService.getTenantByWebsite("https://www.iocoder.cn");
+        TenantDO result = tenantService.getTenantByWebsite("https://example.invalid");
         // 校验存在
         assertPojoEquals(result, dbTenant);
     }

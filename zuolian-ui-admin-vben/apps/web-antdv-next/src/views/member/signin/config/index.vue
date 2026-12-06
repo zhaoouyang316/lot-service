@@ -82,7 +82,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="会员等级、积分、签到"
-        url="https://doc.iocoder.cn/member/level/"
+        url="https://example.invalid/member/level/"
       />
     </template>
 

@@ -79,7 +79,7 @@ onActivated(async () => {
   <Page v-if="accessible">
     <DocAlert
       title="【员工】员工管理"
-      url="https://doc.iocoder.cn/hrm/employee/"
+      url="https://example.invalid/hrm/employee/"
     />
     <ElCard shadow="never" :style="{ marginBottom: '15px' }">
       <div class="flex items-center justify-between">

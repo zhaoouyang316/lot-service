@@ -90,7 +90,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【质量】检测项设置、常见缺陷"
-        url="https://doc.iocoder.cn/mes/qc/base/"
+        url="https://example.invalid/mes/qc/base/"
       />
     </template>
 

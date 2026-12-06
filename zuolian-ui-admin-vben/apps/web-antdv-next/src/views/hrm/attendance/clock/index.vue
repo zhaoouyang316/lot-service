@@ -18,7 +18,7 @@ const activeTab = ref('overview');
     <template #doc>
       <DocAlert
         title="【考勤】考勤管理"
-        url="https://doc.iocoder.cn/hrm/attendance/"
+        url="https://example.invalid/hrm/attendance/"
       />
     </template>
     <Tabs

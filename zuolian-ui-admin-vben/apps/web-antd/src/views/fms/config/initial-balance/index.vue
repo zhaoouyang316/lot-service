@@ -471,7 +471,7 @@ function handleBeforeUnload(event: BeforeUnloadEvent) {
     <template #doc>
       <DocAlert
         title="【设置】币别、科目、辅助核算、初始余额"
-        url="https://doc.iocoder.cn/fms/config/accounting/"
+        url="https://example.invalid/fms/config/accounting/"
       />
     </template>
     <AssistFormModal @success="addAssist" />

@@ -101,7 +101,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【绩效】绩效模板、绩效计划"
-        url="https://doc.iocoder.cn/hrm/performance/template-plan/"
+        url="https://example.invalid/hrm/performance/template-plan/"
       />
     </template>
     <FormModal @success="handleRefresh" />

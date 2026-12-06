@@ -100,7 +100,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【生产】工序设置、工艺流程"
-        url="https://doc.iocoder.cn/mes/pro/process-route/"
+        url="https://example.invalid/mes/pro/process-route/"
       />
     </template>
 

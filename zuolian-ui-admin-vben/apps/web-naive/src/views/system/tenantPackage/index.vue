@@ -117,7 +117,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="SaaS 多租户" url="https://doc.iocoder.cn/saas-tenant/" />
+      <DocAlert title="SaaS 多租户" url="https://example.invalid/saas-tenant/" />
     </template>
 
     <FormModal @success="handleRefresh" />

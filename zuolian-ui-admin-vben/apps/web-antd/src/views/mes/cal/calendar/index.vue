@@ -22,7 +22,7 @@ const activeTab = ref<string>('type');
     <template #doc>
       <DocAlert
         title="【排班】排班计划、排班日历"
-        url="https://doc.iocoder.cn/mes/cal/calendar/"
+        url="https://example.invalid/mes/cal/calendar/"
       />
     </template>
     <div class="bg-card rounded-md p-3">

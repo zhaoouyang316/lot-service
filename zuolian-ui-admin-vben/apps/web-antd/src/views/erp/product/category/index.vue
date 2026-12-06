@@ -114,7 +114,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【产品】产品信息、分类、单位"
-        url="https://doc.iocoder.cn/erp/product/"
+        url="https://example.invalid/erp/product/"
       />
     </template>
 

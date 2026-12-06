@@ -102,7 +102,7 @@ public class ProductCommentServiceImplTest extends BaseDbUnitTest {
     public void testCreateComment_ignoreUserIdAndOrderItemId() throws Exception {
         // 准备参数：旧调用方仍传入 userId、orderItemId，使用 Spring MVC 默认的 Jackson2ObjectMapperBuilder 反序列化
         String json = "{\"userId\":968,\"orderItemId\":1024,\"skuId\":1,\"userNickname\":\"芋艿\","
-                + "\"userAvatar\":\"https://www.iocoder.cn/1.png\",\"descriptionScores\":5,\"benefitScores\":5,"
+                + "\"userAvatar\":\"https://example.invalid/1.png\",\"descriptionScores\":5,\"benefitScores\":5,"
                 + "\"content\":\"好评\",\"picUrls\":[]}";
         ProductCommentCreateReqVO reqVO = Jackson2ObjectMapperBuilder.json().build()
                 .readValue(json, ProductCommentCreateReqVO.class);

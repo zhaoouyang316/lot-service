@@ -1,8 +1,8 @@
 UPDATE system_menu SET visible=0 WHERE id=148 AND path='/bpm' AND deleted=0; -- 工作流程
-UPDATE system_menu SET visible=0 WHERE id=194 AND path='https://www.iocoder.cn' AND deleted=0; -- 作者动态
+UPDATE system_menu SET visible=0 WHERE id=194 AND path='https://example.invalid' AND deleted=0; -- 作者动态
 UPDATE system_menu SET visible=0 WHERE id=207 AND path='/report' AND deleted=0; -- 报表管理
-UPDATE system_menu SET visible=0 WHERE id=347 AND path='https://doc.iocoder.cn/' AND deleted=0; -- Boot 开发文档
-UPDATE system_menu SET visible=0 WHERE id=348 AND path='https://cloud.iocoder.cn' AND deleted=0; -- Cloud 开发文档
+UPDATE system_menu SET visible=0 WHERE id=347 AND path='https://example.invalid/' AND deleted=0; -- Boot 开发文档
+UPDATE system_menu SET visible=0 WHERE id=348 AND path='https://example.invalid' AND deleted=0; -- Cloud 开发文档
 UPDATE system_menu SET visible=0 WHERE id=480 AND path='/crm' AND deleted=0; -- CRM 系统
 UPDATE system_menu SET visible=0 WHERE id=597 AND path='/erp' AND deleted=0; -- ERP 系统
 UPDATE system_menu SET visible=0 WHERE id=791 AND path='/ai' AND deleted=0; -- AI 大模型

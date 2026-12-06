@@ -278,7 +278,7 @@ onMounted(async () => {
     <template #doc>
       <DocAlert
         title="【办公】企业邮箱"
-        url="https://doc.iocoder.cn/oa/mail/"
+        url="https://example.invalid/oa/mail/"
       />
     </template>
     <div class="h-full overflow-x-auto border border-border bg-card">

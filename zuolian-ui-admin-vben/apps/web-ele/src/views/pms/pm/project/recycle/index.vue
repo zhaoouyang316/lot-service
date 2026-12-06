@@ -80,7 +80,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【PMS】项目中心、工作台与项目管理"
-        url="https://doc.iocoder.cn/pms/pm/project/"
+        url="https://example.invalid/pms/pm/project/"
       />
     </template>
     <!-- 回收站项目列表 -->

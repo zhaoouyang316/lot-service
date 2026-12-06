@@ -25,42 +25,42 @@ public class BannerApplicationRunner implements ApplicationRunner {
                             "开发文档: \t{} \n\t" +
                             "视频教程: \t{} \n" +
                             "----------------------------------------------------------",
-                    "https://cloud.iocoder.cn/api-doc/",
-                    "https://cloud.iocoder.cn",
+                    "https://example.invalid/api-doc/",
+                    "https://example.invalid",
                     "https://t.zsxq.com/02Yf6M7Qn");
 
             // 工作流
-            System.out.println("[工作流模块 yudao-module-bpm 教程][参考 https://cloud.iocoder.cn/bpm/ 开启]");
+            System.out.println("[工作流模块 yudao-module-bpm 教程][参考 https://example.invalid/bpm/ 开启]");
             // 支付平台
-            System.out.println("[支付系统 yudao-module-pay - 教程][参考 https://cloud.iocoder.cn/pay/build/ 开启]");
+            System.out.println("[支付系统 yudao-module-pay - 教程][参考 https://example.invalid/pay/build/ 开启]");
             // 数据报表
-            System.out.println("[报表模块 yudao-module-report 教程][参考 https://cloud.iocoder.cn/report/ 开启]");
+            System.out.println("[报表模块 yudao-module-report 教程][参考 https://example.invalid/report/ 开启]");
             // 微信公众号
-            System.out.println("[微信公众号 yudao-module-mp 教程][参考 https://cloud.iocoder.cn/mp/build/ 开启]");
+            System.out.println("[微信公众号 yudao-module-mp 教程][参考 https://example.invalid/mp/build/ 开启]");
             // 商城系统
-            System.out.println("[商城系统 yudao-module-mall 教程][参考 https://cloud.iocoder.cn/mall/build/ 开启]");
+            System.out.println("[商城系统 yudao-module-mall 教程][参考 https://example.invalid/mall/build/ 开启]");
             // ERP 系统
-            System.out.println("[ERP 系统 yudao-module-erp - 教程][参考 https://cloud.iocoder.cn/erp/build/ 开启]");
+            System.out.println("[ERP 系统 yudao-module-erp - 教程][参考 https://example.invalid/erp/build/ 开启]");
             // WMS 仓库管理系统
-            System.out.println("[WMS 仓库管理系统 yudao-module-wms - 教程][参考 https://cloud.iocoder.cn/wms/build/ 开启]");
+            System.out.println("[WMS 仓库管理系统 yudao-module-wms - 教程][参考 https://example.invalid/wms/build/ 开启]");
             // CRM 系统
-            System.out.println("[CRM 系统 yudao-module-crm - 教程][参考 https://cloud.iocoder.cn/crm/build/ 开启]");
+            System.out.println("[CRM 系统 yudao-module-crm - 教程][参考 https://example.invalid/crm/build/ 开启]");
             // MES 系统
-            System.out.println("[MES 系统 yudao-module-mes - 教程][参考 https://cloud.iocoder.cn/mes/build/ 开启]");
+            System.out.println("[MES 系统 yudao-module-mes - 教程][参考 https://example.invalid/mes/build/ 开启]");
             // HRM 人力资源管理系统
-            System.out.println("[HRM 人力资源管理系统 yudao-module-hrm - 教程][参考 https://cloud.iocoder.cn/hrm/build/ 开启]");
+            System.out.println("[HRM 人力资源管理系统 yudao-module-hrm - 教程][参考 https://example.invalid/hrm/build/ 开启]");
             // FMS 财务管理系统
-            System.out.println("[FMS 财务管理系统 yudao-module-fms - 教程][参考 https://cloud.iocoder.cn/fms/build/ 开启]");
+            System.out.println("[FMS 财务管理系统 yudao-module-fms - 教程][参考 https://example.invalid/fms/build/ 开启]");
             // PMS 项目管理系统
-            System.out.println("[PMS 项目管理系统 yudao-module-pms - 教程][参考 https://cloud.iocoder.cn/pms/build/ 开启]");
+            System.out.println("[PMS 项目管理系统 yudao-module-pms - 教程][参考 https://example.invalid/pms/build/ 开启]");
             // OA 办公自动化
-            System.out.println("[OA 协同办公 yudao-module-oa - 教程][参考 https://cloud.iocoder.cn/oa/build/ 开启]");
+            System.out.println("[OA 协同办公 yudao-module-oa - 教程][参考 https://example.invalid/oa/build/ 开启]");
             // AI 大模型
-            System.out.println("[AI 大模型 yudao-module-ai - 教程][参考 https://cloud.iocoder.cn/ai/build/ 开启]");
+            System.out.println("[AI 大模型 yudao-module-ai - 教程][参考 https://example.invalid/ai/build/ 开启]");
             // IoT 物联网
-            System.out.println("[IoT 物联网 yudao-module-iot - 教程][参考 https://cloud.iocoder.cn/iot/build/ 开启]");
+            System.out.println("[IoT 物联网 yudao-module-iot - 教程][参考 https://example.invalid/iot/build/ 开启]");
             // IM 即时通讯
-            System.out.println("[IM 即时通讯 yudao-module-im - 教程][参考 https://cloud.iocoder.cn/im/build/ 开启]");
+            System.out.println("[IM 即时通讯 yudao-module-im - 教程][参考 https://example.invalid/im/build/ 开启]");
         });
     }
 

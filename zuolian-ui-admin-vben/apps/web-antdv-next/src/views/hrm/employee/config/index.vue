@@ -34,7 +34,7 @@ async function submitForm() {
     <template #doc>
       <DocAlert
         title="【员工】员工管理"
-        url="https://doc.iocoder.cn/hrm/employee/"
+        url="https://example.invalid/hrm/employee/"
       />
     </template>
     <Tabs v-model:active-key="activeTab" :destroy-on-hidden="false">

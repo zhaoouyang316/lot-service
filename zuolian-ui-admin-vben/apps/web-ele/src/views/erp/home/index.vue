@@ -39,7 +39,7 @@ onMounted(async () => {
     <template #doc>
       <DocAlert
         title="ERP 手册（功能开启）"
-        url="https://doc.iocoder.cn/erp/build/"
+        url="https://example.invalid/erp/build/"
       />
     </template>
 

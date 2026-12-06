@@ -141,7 +141,7 @@ onActivated(() => {
     <template #doc>
       <DocAlert
         title="审批接入（业务表单）"
-        url="https://doc.iocoder.cn/bpm/use-business-form/"
+        url="https://example.invalid/bpm/use-business-form/"
       />
     </template>
 

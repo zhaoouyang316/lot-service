@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
              xmlns:flowable="http://flowable.org/bpmn"
-             targetNamespace="http://www.yudao.iocoder.cn/bpm">
+             targetNamespace="http://example.invalid/bpm">
     <!-- 子流程多实例：与 SimpleModelUtils 生成的结构一致（子流程发起人同主流程），被调用的子流程为 multiChild -->
     <process id="multiChild" name="子流程" isExecutable="true">
         <startEvent id="multiChild-start"/>

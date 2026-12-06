@@ -83,6 +83,6 @@ java -Dfile.encoding=UTF-8 -jar yudao-server/target/yudao-server.jar
 
 ## 依据
 
-- https://cloud.iocoder.cn/iot/build/#_2-第二步-搭建时序数据库
-- https://cloud.iocoder.cn/quick-start/#_8-单体启动模式
+<!-- - https://cloud.iocoder.cn/iot/build/#_2-第二步-搭建时序数据库 -->
+<!-- - https://cloud.iocoder.cn/quick-start/#_8-单体启动模式 -->
 - 本地《单体框架约束》《打包部署》《单体框架切换微服务》与本轮真实构建、归档检查、启动日志和HTTP验收。

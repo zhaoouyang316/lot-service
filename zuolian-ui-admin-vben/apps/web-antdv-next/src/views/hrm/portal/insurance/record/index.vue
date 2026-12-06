@@ -88,7 +88,7 @@ onActivated(async () => {
     <template #doc>
       <DocAlert
         title="【社保】社保管理"
-        url="https://doc.iocoder.cn/hrm/insurance/"
+        url="https://example.invalid/hrm/insurance/"
       />
     </template>
     <Grid table-title="社保管理">

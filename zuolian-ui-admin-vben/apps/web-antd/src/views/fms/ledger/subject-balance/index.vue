@@ -149,7 +149,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【账簿】账簿管理"
-        url="https://doc.iocoder.cn/fms/ledger/"
+        url="https://example.invalid/fms/ledger/"
       />
     </template>
     <div class="flex h-full flex-col">

@@ -444,7 +444,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【凭证】凭证管理"
-        url="https://doc.iocoder.cn/fms/voucher/"
+        url="https://example.invalid/fms/voucher/"
       />
     </template>
     <div

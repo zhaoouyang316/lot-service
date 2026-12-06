@@ -302,7 +302,7 @@ function getFileIcon(name: string) {
     <template #doc>
       <DocAlert
         title="【办公】企业云盘"
-        url="https://doc.iocoder.cn/oa/file/"
+        url="https://example.invalid/oa/file/"
       />
     </template>
 

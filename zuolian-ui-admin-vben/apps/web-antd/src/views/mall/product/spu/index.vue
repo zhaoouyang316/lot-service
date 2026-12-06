@@ -211,7 +211,7 @@ onMounted(async () => {
     <template #doc>
       <DocAlert
         title="【商品】商品 SPU 与 SKU"
-        url="https://doc.iocoder.cn/mall/product-spu-sku/"
+        url="https://example.invalid/mall/product-spu-sku/"
       />
     </template>
 

@@ -46,7 +46,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="WMS 手册（功能开启）"
-        url="https://doc.iocoder.cn/wms/build/"
+        url="https://example.invalid/wms/build/"
       />
     </template>
     <div class="flex flex-col gap-2">

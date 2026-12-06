@@ -278,8 +278,8 @@ public class BpmTaskServiceImplTest extends BaseMockitoUnitTest {
         String returnFlagKey = String.format(BpmnVariableConstants.PROCESS_INSTANCE_VARIABLE_RETURN_FLAG, "task1");
         when(runtimeService.hasVariable("process-instance-1", returnFlagKey)).thenReturn(true);
         BpmTaskApproveReqVO reqVO = new BpmTaskApproveReqVO().setId("task-1").setReason("同意")
-                .setSignPicUrl("https://www.iocoder.cn/sign.png")
-                .setAttachments(List.of("https://www.iocoder.cn/files/a.pdf"))
+                .setSignPicUrl("https://example.invalid/sign.png")
+                .setAttachments(List.of("https://example.invalid/files/a.pdf"))
                 .setVariables(Map.of("day", 3))
                 .setNextAssignees(Map.of("task2", List.of(2L)));
 
@@ -290,10 +290,10 @@ public class BpmTaskServiceImplTest extends BaseMockitoUnitTest {
                 BpmTaskStatusEnum.APPROVE.getStatus());
         verify(flowableTaskService).setVariableLocal("task-1", BpmnVariableConstants.TASK_VARIABLE_REASON, "同意");
         verify(flowableTaskService).setVariableLocal("task-1", BpmnVariableConstants.TASK_SIGN_PIC_URL,
-                "https://www.iocoder.cn/sign.png");
+                "https://example.invalid/sign.png");
         verify(commentService).createComment("task-1", "process-instance-1", BpmCommentTypeEnum.APPROVE, "同意");
         verify(flowableTaskService).createAttachment(BpmAttachmentTypeEnum.TASK_ATTACHMENT.getType(), "task-1",
-                "process-instance-1", "a.pdf", null, "https://www.iocoder.cn/files/a.pdf");
+                "process-instance-1", "a.pdf", null, "https://example.invalid/files/a.pdf");
         // 断言：流程变量合并历史变量与前端变量，并记录下一个节点的审批人
         Map<String, Object> processVariables = captureProcessVariables();
         assertEquals("事假", processVariables.get("reason"));

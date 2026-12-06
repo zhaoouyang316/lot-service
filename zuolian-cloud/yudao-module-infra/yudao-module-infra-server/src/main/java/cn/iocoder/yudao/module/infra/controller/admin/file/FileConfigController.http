@@ -13,7 +13,7 @@ Authorization: Bearer {{token}}
     "accessSecret": "x",
     "bucket": "ruoyi-vue-pro",
     "endpoint": "s3-cn-south-1.qiniucs.com",
-    "domain": "http://test.yudao.iocoder.cn",
+    "domain": "http://example.invalid",
     "region": "oss-cn-beijing"
   }
 }
@@ -33,7 +33,7 @@ Authorization: Bearer {{token}}
     "accessSecret": "x",
     "bucket": "ruoyi-vue-pro",
     "endpoint": "s3-cn-south-1.qiniucs.com",
-    "domain": "http://test.yudao.iocoder.cn",
+    "domain": "http://example.invalid",
     "region": "oss-cn-beijing"
   }
 }

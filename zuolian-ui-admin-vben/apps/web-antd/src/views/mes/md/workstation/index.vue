@@ -119,7 +119,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【基础】车间设置、工作站设置"
-        url="https://doc.iocoder.cn/mes/md/workshop/"
+        url="https://example.invalid/mes/md/workshop/"
       />
     </template>
 

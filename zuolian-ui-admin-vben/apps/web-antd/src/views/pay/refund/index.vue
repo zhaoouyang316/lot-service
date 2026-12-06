@@ -73,7 +73,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="支付宝、微信退款接入"
-        url="https://doc.iocoder.cn/pay/refund-demo/"
+        url="https://example.invalid/pay/refund-demo/"
       />
     </template>
     <DetailModal @success="handleRefresh" />

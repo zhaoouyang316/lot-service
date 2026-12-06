@@ -135,7 +135,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="流程发起、取消、重新发起"
-        url="https://doc.iocoder.cn/bpm/process-instance"
+        url="https://example.invalid/bpm/process-instance"
       />
     </template>
 

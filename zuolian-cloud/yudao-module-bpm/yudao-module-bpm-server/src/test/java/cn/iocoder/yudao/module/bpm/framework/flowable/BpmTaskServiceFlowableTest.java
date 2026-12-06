@@ -178,12 +178,12 @@ public class BpmTaskServiceFlowableTest extends BaseFlowableUnitTest {
 
         // 调用
         bpmTaskService.approveTask(1L, new BpmTaskApproveReqVO().setId(task1.getId()).setReason("同意")
-                .setSignPicUrl("https://www.iocoder.cn/sign.png")
-                .setAttachments(List.of("https://www.iocoder.cn/files/a.pdf"))
+                .setSignPicUrl("https://example.invalid/sign.png")
+                .setAttachments(List.of("https://example.invalid/files/a.pdf"))
                 .setVariables(Map.of("day", 3)));
         // 断言：签名、表单变量保存到任务上，表单变量同步到流程实例
         HistoricTaskInstance historicTask = bpmTaskService.getHistoricTask(task1.getId());
-        assertEquals("https://www.iocoder.cn/sign.png",
+        assertEquals("https://example.invalid/sign.png",
                 historicTask.getTaskLocalVariables().get(BpmnVariableConstants.TASK_SIGN_PIC_URL));
         assertEquals(3, historicTask.getTaskLocalVariables().get("day"));
         assertEquals(3, runtimeService.getVariable(processInstanceId, "day"));
@@ -192,7 +192,7 @@ public class BpmTaskServiceFlowableTest extends BaseFlowableUnitTest {
                 BpmAttachmentTypeEnum.TASK_ATTACHMENT);
         assertEquals(1, attachments.size());
         assertEquals("a.pdf", attachments.get(0).getName());
-        assertEquals("https://www.iocoder.cn/files/a.pdf", attachments.get(0).getUrl());
+        assertEquals("https://example.invalid/files/a.pdf", attachments.get(0).getUrl());
         assertEquals("task2", getRunningTask(processInstanceId).getTaskDefinitionKey());
     }
 
@@ -215,7 +215,7 @@ public class BpmTaskServiceFlowableTest extends BaseFlowableUnitTest {
 
         // 调用：task1 未配置驳回策略，默认结束流程
         bpmTaskService.rejectTask(1L, new BpmTaskRejectReqVO().setId(task1.getId()).setReason("不同意")
-                .setAttachments(List.of("https://www.iocoder.cn/files/b.pdf")));
+                .setAttachments(List.of("https://example.invalid/files/b.pdf")));
         // 断言：任务不通过，附件保存到任务上
         assertTaskStatus(task1.getId(), BpmTaskStatusEnum.REJECT.getStatus(), "不同意");
         List<Attachment> attachments = bpmTaskService.getAttachments(processInstanceId, Set.of(task1.getId()),

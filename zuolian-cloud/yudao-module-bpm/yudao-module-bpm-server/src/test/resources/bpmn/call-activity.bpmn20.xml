@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
              xmlns:flowable="http://flowable.org/bpmn"
-             targetNamespace="http://www.yudao.iocoder.cn/bpm">
+             targetNamespace="http://example.invalid/bpm">
     <!-- 主流程：通过 callActivity 发起 twoStepApprove 子流程，子流程挂载不中断的超时边界事件 -->
     <process id="callActivityParent" name="主流程" isExecutable="true">
         <startEvent id="start"/>

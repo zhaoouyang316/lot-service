@@ -309,7 +309,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【薪资】月度工资、工资条"
-        url="https://doc.iocoder.cn/hrm/salary/payroll/"
+        url="https://example.invalid/hrm/salary/payroll/"
       />
     </template>
     <div class="shrink-0">

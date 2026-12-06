@@ -182,7 +182,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【基础】商品、SKU、分类、品牌"
-        url="https://doc.iocoder.cn/wms/md/item/"
+        url="https://example.invalid/wms/md/item/"
       />
     </template>
 

@@ -326,7 +326,7 @@ onActivated(async () => {
   <Page v-if="accessible">
     <DocAlert
       title="【绩效】绩效考核、绩效档案"
-      url="https://doc.iocoder.cn/hrm/performance/assessment/"
+      url="https://example.invalid/hrm/performance/assessment/"
     />
     <ElCard shadow="never">
       <PerformanceTaskTabs

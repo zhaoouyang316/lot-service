@@ -40,7 +40,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="MES 手册（功能开启）"
-        url="https://doc.iocoder.cn/mes/build/"
+        url="https://example.invalid/mes/build/"
       />
     </template>
 

@@ -594,7 +594,7 @@ watch([() => route.query.folderId, () => route.query.documentId], () => {
     <template #doc>
       <DocAlert
         title="【PMS】文档与协作"
-        url="https://doc.iocoder.cn/pms/kb/document/"
+        url="https://example.invalid/pms/kb/document/"
       />
     </template>
 

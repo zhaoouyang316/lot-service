@@ -219,7 +219,7 @@ function createRequestClient(baseURL: string, options?: RequestClientOptions) {
       }
       if (error?.data?.code === 901 || responseData.code === 901) {
         ElMessage.error(
-          `${errorMessage || msg}，参考 https://doc.iocoder.cn/ 教程搭建本地环境`,
+          `${errorMessage || msg}，参考 https://example.invalid/ 教程搭建本地环境`,
         );
         return;
       }

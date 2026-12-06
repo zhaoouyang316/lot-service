@@ -9,7 +9,7 @@
   {
     "id": 194,
     "name": "作者动态",
-    "path": "https://www.iocoder.cn",
+    "path": "https://example.invalid",
     "visible": 1,
     "status": 0
   },
@@ -23,14 +23,14 @@
   {
     "id": 347,
     "name": "Boot 开发文档",
-    "path": "https://doc.iocoder.cn/",
+    "path": "https://example.invalid/",
     "visible": 1,
     "status": 0
   },
   {
     "id": 348,
     "name": "Cloud 开发文档",
-    "path": "https://cloud.iocoder.cn",
+    "path": "https://example.invalid",
     "visible": 1,
     "status": 0
   },

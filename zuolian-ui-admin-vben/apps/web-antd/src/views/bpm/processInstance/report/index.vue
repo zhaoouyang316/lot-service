@@ -139,7 +139,7 @@ onMounted(async () => {
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="流程实例报表" url="https://doc.iocoder.cn/bpm/" />
+      <DocAlert title="流程实例报表" url="https://example.invalid/bpm/" />
     </template>
     <Grid table-title="流程实例列表">
       <template #actions="{ row }">

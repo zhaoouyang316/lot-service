@@ -99,7 +99,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【设备】点检记录、保养记录、维修单"
-        url="https://doc.iocoder.cn/mes/dv/check-record/"
+        url="https://example.invalid/mes/dv/check-record/"
       />
     </template>
     <FormModal @success="handleRefresh" />

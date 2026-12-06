@@ -65,7 +65,7 @@ onMounted(() => {
   <Page>
     <DocAlert
       title="【组织】工作台、组织架构"
-      url="https://doc.iocoder.cn/hrm/organization/"
+      url="https://example.invalid/hrm/organization/"
     />
     <div v-loading="loading">
       <div class="mb-4 text-2xl leading-7">HR 工作台</div>

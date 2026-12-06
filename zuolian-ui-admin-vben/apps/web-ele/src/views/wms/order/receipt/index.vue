@@ -224,7 +224,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【单据】入库"
-        url="https://doc.iocoder.cn/wms/order/receipt/"
+        url="https://example.invalid/wms/order/receipt/"
       />
     </template>
     <FormModal @success="handleRefresh" />

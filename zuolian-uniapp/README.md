@@ -10,8 +10,8 @@
 ## 🐶 新手必读
 
 <!-- * 演示地址：<https://doc.iocoder.cn/mall-preview/> -->
-* 启动文档：<https://doc.iocoder.cn/quick-start/>
-* 视频教程：<https://doc.iocoder.cn/video/>
+<!-- * 启动文档：<https://doc.iocoder.cn/quick-start/> -->
+<!-- * 视频教程：<https://doc.iocoder.cn/video/> -->
 
 ## 🐯 商城简介
 
@@ -30,11 +30,11 @@
 
 支持 Spring Boot、Spring Cloud 两种架构：
 
-① Spring Boot 单体架构：<https://doc.iocoder.cn>
+<!-- ① Spring Boot 单体架构：<https://doc.iocoder.cn> -->
 
 ![架构图](/.image/common/ruoyi-vue-pro-architecture.png)
 
-② Spring Cloud 微服务架构：<https://cloud.iocoder.cn>
+<!-- ② Spring Cloud 微服务架构：<https://cloud.iocoder.cn> -->
 
 ![架构图](/.image/common/yudao-cloud-architecture.png)
 

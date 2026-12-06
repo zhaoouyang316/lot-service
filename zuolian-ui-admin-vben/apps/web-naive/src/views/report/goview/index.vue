@@ -18,7 +18,7 @@ const src = ref(
     <template #doc>
       <DocAlert
         title="大屏设计器"
-        url="https://doc.iocoder.cn/report/screen/"
+        url="https://example.invalid/report/screen/"
       />
     </template>
 

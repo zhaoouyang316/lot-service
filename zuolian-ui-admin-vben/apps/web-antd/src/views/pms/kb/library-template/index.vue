@@ -83,7 +83,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【PMS】知识库管理"
-        url="https://doc.iocoder.cn/pms/kb/library/"
+        url="https://example.invalid/pms/kb/library/"
       />
     </template>
     <Grid>

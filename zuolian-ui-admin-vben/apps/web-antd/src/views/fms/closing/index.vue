@@ -177,7 +177,7 @@ function disabledMonth(date: Dayjs) {
     <template #doc>
       <DocAlert
         title="【结账】期末结账"
-        url="https://doc.iocoder.cn/fms/closing/"
+        url="https://example.invalid/fms/closing/"
       />
     </template>
     <!-- 会计期间 -->

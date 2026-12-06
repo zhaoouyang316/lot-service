@@ -53,7 +53,7 @@ const [Grid] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【库存】库存记录、流水、统计"
-        url="https://doc.iocoder.cn/wms/inventory/"
+        url="https://example.invalid/wms/inventory/"
       />
     </template>
 

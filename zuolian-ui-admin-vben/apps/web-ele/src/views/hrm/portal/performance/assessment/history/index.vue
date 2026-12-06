@@ -65,7 +65,7 @@ onActivated(async () => {
     <template #doc>
       <DocAlert
         title="【绩效】绩效考核、绩效档案"
-        url="https://doc.iocoder.cn/hrm/performance/assessment/"
+        url="https://example.invalid/hrm/performance/assessment/"
       />
     </template>
 

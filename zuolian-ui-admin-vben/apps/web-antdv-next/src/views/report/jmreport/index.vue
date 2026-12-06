@@ -17,7 +17,7 @@ const src = ref(
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="报表设计器" url="https://doc.iocoder.cn/report/" />
+      <DocAlert title="报表设计器" url="https://example.invalid/report/" />
     </template>
 
     <IFrame :src="src" />

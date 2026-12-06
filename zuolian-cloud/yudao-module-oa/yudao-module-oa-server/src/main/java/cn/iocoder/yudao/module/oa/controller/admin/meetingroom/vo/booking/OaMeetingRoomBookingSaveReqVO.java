@@ -54,7 +54,7 @@ public class OaMeetingRoomBookingSaveReqVO {
     @Size(max = 500, message = "申请备注长度不能超过 {max} 个字符")
     private String remark;
 
-    @Schema(description = "附件地址列表", requiredMode = Schema.RequiredMode.REQUIRED, example = "[\"https://www.iocoder.cn/meeting.pdf\"]")
+    @Schema(description = "附件地址列表", requiredMode = Schema.RequiredMode.REQUIRED, example = "[\"https://example.invalid/meeting.pdf\"]")
     @NotNull(message = "附件地址列表不能为空")
     private List<@NotBlank(message = "附件地址列表不能为空") String> fileUrls;
 

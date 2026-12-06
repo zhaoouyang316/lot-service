@@ -147,7 +147,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【协作】日程、任务、计划与汇报"
-        url="https://doc.iocoder.cn/oa/collaboration/work/"
+        url="https://example.invalid/oa/collaboration/work/"
       />
     </template>
     <CommentFormModal @success="handleRefresh" />

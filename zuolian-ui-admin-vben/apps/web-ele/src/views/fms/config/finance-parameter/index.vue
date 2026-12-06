@@ -240,7 +240,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【设置】账套管理、财务参数、财务指标"
-        url="https://doc.iocoder.cn/fms/config/account-set/"
+        url="https://example.invalid/fms/config/account-set/"
       />
     </template>
     <ElCard v-loading="loading" class="h-full">

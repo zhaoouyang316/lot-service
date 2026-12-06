@@ -151,9 +151,9 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="功能权限"
-        url="https://doc.iocoder.cn/resource-permission"
+        url="https://example.invalid/resource-permission"
       />
-      <DocAlert title="数据权限" url="https://doc.iocoder.cn/data-permission" />
+      <DocAlert title="数据权限" url="https://example.invalid/data-permission" />
     </template>
 
     <FormModal @success="handleRefresh" />

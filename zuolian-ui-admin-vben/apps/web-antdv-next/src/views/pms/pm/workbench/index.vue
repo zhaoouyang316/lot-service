@@ -313,7 +313,7 @@ function refreshWorkbench() {
     <template #doc>
       <DocAlert
         title="PMS 手册（功能开启）"
-        url="https://doc.iocoder.cn/pms/build/"
+        url="https://example.invalid/pms/build/"
       />
     </template>
 

@@ -60,7 +60,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="钱包余额" url="https://doc.iocoder.cn/pay/build/" />
+      <DocAlert title="钱包余额" url="https://example.invalid/pay/build/" />
     </template>
 
     <DetailModal @reload="handleRefresh" />

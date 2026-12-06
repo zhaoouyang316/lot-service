@@ -10,11 +10,11 @@
 ## 🐶 新手必读
 
 - nodejs >= v22.18.0（推荐v24） && pnpm >= 11.0.0（强制使用 pnpm）
-- 演示地址【Vue3 + element-plus】：<http://dashboard-vue3.yudao.iocoder.cn>
-- 演示地址【Vue3 + vben5(ant-design-vue)】：<http://dashboard-vben.yudao.iocoder.cn>
-- 演示地址【Vue2 + element-ui】：<http://dashboard.yudao.iocoder.cn>
-- 启动文档：<https://doc.iocoder.cn/quick-start/>
-- 视频教程：<https://doc.iocoder.cn/video/>
+<!-- - 演示地址【Vue3 + element-plus】：<http://dashboard-vue3.yudao.iocoder.cn> -->
+<!-- - 演示地址【Vue3 + vben5(ant-design-vue)】：<http://dashboard-vben.yudao.iocoder.cn> -->
+<!-- - 演示地址【Vue2 + element-ui】：<http://dashboard.yudao.iocoder.cn> -->
+<!-- - 启动文档：<https://doc.iocoder.cn/quick-start/> -->
+<!-- - 视频教程：<https://doc.iocoder.cn/video/> -->
 
 ## 🐯 平台简介
 
@@ -66,11 +66,11 @@
 
 支持 Spring Boot、Spring Cloud 两种架构：
 
-① Spring Boot 单体架构：<https://doc.iocoder.cn>
+<!-- ① Spring Boot 单体架构：<https://doc.iocoder.cn> -->
 
 ![架构图](/.gitee/image/common/ruoyi-vue-pro-architecture.png)
 
-② Spring Cloud 微服务架构：<https://cloud.iocoder.cn>
+<!-- ② Spring Cloud 微服务架构：<https://cloud.iocoder.cn> -->
 
 ![架构图](/.gitee/image/common/yudao-cloud-architecture.png)
 
@@ -231,13 +231,13 @@
 
 ### ERP 系统
 
-演示地址：<https://doc.iocoder.cn/erp-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/erp-preview/> -->
 
 ![功能图](/.gitee/image/common/erp-feature.png)
 
 ### WMS 系统
 
-演示地址：<https://doc.iocoder.cn/wms-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/wms-preview/> -->
 
 ![功能图](/.gitee/image/common/wms-feature.png)
 
@@ -245,13 +245,13 @@
 
 ### CRM 系统
 
-演示地址：<https://doc.iocoder.cn/crm-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/crm-preview/> -->
 
 ![功能图](/.gitee/image/common/crm-feature.png)
 
 ### MES 系统
 
-演示地址：<https://doc.iocoder.cn/mes-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/mes-preview/> -->
 
 ![功能图](/.gitee/image/common/mes-feature.png)
 
@@ -259,7 +259,7 @@
 
 ### HRM 人力资源管理系统
 
-演示地址：<https://doc.iocoder.cn/hrm-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/hrm-preview/> -->
 
 ![功能图](/.gitee/image/common/hrm-feature.png)
 
@@ -267,7 +267,7 @@
 
 ### FMS 财务管理系统
 
-演示地址：<https://doc.iocoder.cn/fms-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/fms-preview/> -->
 
 ![功能图](/.gitee/image/common/fms-feature.png)
 
@@ -275,7 +275,7 @@
 
 ### PMS 项目管理系统
 
-演示地址：<https://doc.iocoder.cn/pms-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/pms-preview/> -->
 
 ![功能图](/.gitee/image/common/pms-feature.png)
 
@@ -283,7 +283,7 @@
 
 ### OA 协同办公
 
-演示地址：<https://doc.iocoder.cn/oa-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/oa-preview/> -->
 
 ![功能图](/.gitee/image/common/oa-feature.png)
 
@@ -291,7 +291,7 @@
 
 ### AI 大模型
 
-演示地址：<https://doc.iocoder.cn/ai-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/ai-preview/> -->
 
 ![功能图](/.gitee/image/common/ai-feature.png)
 
@@ -299,7 +299,7 @@
 
 ### IoT 物联网
 
-演示地址：<https://doc.iocoder.cn/iot/build>
+<!-- 演示地址：<https://doc.iocoder.cn/iot/build> -->
 
 ![功能图](/.gitee/image/common/iot-feature.png)
 
@@ -307,9 +307,9 @@
 
 ### IM 即时通讯
 
-演示地址（Vue3 + Vben5）：<http://dashboard-vben.yudao.iocoder.cn>
+<!-- 演示地址（Vue3 + Vben5）：<http://dashboard-vben.yudao.iocoder.cn> -->
 
-使用文档：<https://doc.iocoder.cn/im-preview/>
+<!-- 使用文档：<https://doc.iocoder.cn/im-preview/> -->
 
 ![功能图](/.gitee/image/common/im-feature.png)
 

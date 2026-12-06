@@ -14,15 +14,15 @@
 
 如果这个项目让你有所收获，记得 Star 关注哦，这对我是非常不错的鼓励与支持。
 
-可参考 [《迁移文档》](https://cloud.iocoder.cn/migrate-module/) ，只需要 5-10 分钟，即可将【完整版】按需迁移到【精简版】
+<!-- 可参考 [《迁移文档》](https://cloud.iocoder.cn/migrate-module/) ，只需要 5-10 分钟，即可将【完整版】按需迁移到【精简版】 -->
 
 ## 🐶 新手必读
 
-* 演示地址【Vue3 + element-plus】：<http://dashboard-vue3.yudao.iocoder.cn>
-* 演示地址【Vue3 + vben(ant-design-vue)】：<http://dashboard-vben.yudao.iocoder.cn>
-* 演示地址【Vue2 + element-ui】：<http://dashboard.yudao.iocoder.cn>
-* 启动文档：<https://cloud.iocoder.cn/quick-start/>
-* 视频教程：<https://cloud.iocoder.cn/video/>
+<!-- * 演示地址【Vue3 + element-plus】：<http://dashboard-vue3.yudao.iocoder.cn> -->
+<!-- * 演示地址【Vue3 + vben(ant-design-vue)】：<http://dashboard-vben.yudao.iocoder.cn> -->
+<!-- * 演示地址【Vue2 + element-ui】：<http://dashboard.yudao.iocoder.cn> -->
+<!-- * 启动文档：<https://cloud.iocoder.cn/quick-start/> -->
+<!-- * 视频教程：<https://cloud.iocoder.cn/video/> -->
 
 ## 🐰 版本说明
 
@@ -34,7 +34,7 @@
 * 【完整版】：包括系统功能、基础设施、工作流程、支付系统、数据报表、微信公众号、商城系统、会员中心、ERP、WMS、CRM、MES、HRM、FMS、PMS、OA 协同办公、AI 大模型、IoT 物联网、IM 即时通讯等功能
 * 【精简版】：只包括系统功能、基础设施功能，不包括工作流程、支付系统、数据报表、微信公众号、商城系统、会员中心、ERP、WMS、CRM、MES、HRM、FMS、PMS、OA 协同办公、AI 大模型、IoT 物联网、IM 即时通讯等功能
 
-可参考 [《迁移文档》](https://cloud.iocoder.cn/migrate-module/) ，只需要 5-10 分钟，即可将【完整版】按需迁移到【精简版】
+<!-- 可参考 [《迁移文档》](https://cloud.iocoder.cn/migrate-module/) ，只需要 5-10 分钟，即可将【完整版】按需迁移到【精简版】 -->
 
 ## 🐯 平台简介
 
@@ -68,15 +68,15 @@
 
 | 类别       | 支持                                                  | 说明                                                                                                                                                                                         |
 |----------|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 国产操作系统   | 银河麒麟、统信 UOS 等 Linux 系统                              | 参考 [《Linux 部署》](https://cloud.iocoder.cn/deployment-linux/)，选择与 CPU 架构匹配的 JDK                                                                                                          |
+| 国产操作系统   | 银河麒麟、统信 UOS 等 Linux 系统                              | 参考 [《Linux 部署》](https://example.invalid/deployment-linux/)，选择与 CPU 架构匹配的 JDK                                                                                                          |
 | 关系型数据库   | MySQL、MariaDB、Oracle、PostgreSQL、SQL Server          | 默认使用 MySQL                                                                                                                                                                                 |
-| 国产关系型数据库 | 达梦 DM、人大金仓 KingbaseES、openGauss、瀚高 HighGo、OceanBase、TiDB、华为 GaussDB、云和恩墨 MogDB、海量 Vastbase G100、PolarDB、神通 | 参考 [《国产信创数据库》](https://cloud.iocoder.cn/xinchuang-db/) |
-| 国产缓存     | 东方通 TongRDS、宝兰德 BES CacheDB                         | 替换 Redis，参考 [《国产信创数据库》](https://cloud.iocoder.cn/xinchuang-db/)                                                                                           |
-| 国产应用服务器  | 东方通 TongWeb、宝兰德 BES AppServer                       | 替换 Tomcat（`yudao-gateway` 基于 WebFlux，不适用），参考 [《东方通服务器部署》](https://cloud.iocoder.cn/deployment-tong/)、[《宝兰德服务器部署》](https://cloud.iocoder.cn/deployment-bes/) |
-| 国产 Web 服务器 | 东方通 TongHttpServer                                   | 替换 Nginx，提供静态资源、反向代理，参考 [《东方通服务器部署》](https://cloud.iocoder.cn/deployment-tong/)                                                                                                   |
+| 国产关系型数据库 | 达梦 DM、人大金仓 KingbaseES、openGauss、瀚高 HighGo、OceanBase、TiDB、华为 GaussDB、云和恩墨 MogDB、海量 Vastbase G100、PolarDB、神通 | 参考 [《国产信创数据库》](https://example.invalid/xinchuang-db/) |
+| 国产缓存     | 东方通 TongRDS、宝兰德 BES CacheDB                         | 替换 Redis，参考 [《国产信创数据库》](https://example.invalid/xinchuang-db/)                                                                                           |
+| 国产应用服务器  | 东方通 TongWeb、宝兰德 BES AppServer                       | 替换 Tomcat（`yudao-gateway` 基于 WebFlux，不适用），参考 [《东方通服务器部署》](https://example.invalid/deployment-tong/)、[《宝兰德服务器部署》](https://example.invalid/deployment-bes/) |
+| 国产 Web 服务器 | 东方通 TongHttpServer                                   | 替换 Nginx，提供静态资源、反向代理，参考 [《东方通服务器部署》](https://example.invalid/deployment-tong/)                                                                                                   |
 
-* 数据库脚本：[`sql`](sql/) 目录提供 MySQL、Oracle、PostgreSQL、SQL Server、达梦、人大金仓、openGauss、瀚高、OceanBase 的项目初始化脚本（含 Quartz），优先使用对应目录；MariaDB、TiDB 直接使用 MySQL 脚本；GaussDB、MogDB、Vastbase G100 基于 openGauss 脚本导入，PolarDB PostgreSQL 版直接使用 PostgreSQL 脚本；神通需按 [文档](https://cloud.iocoder.cn/xinchuang-db/#_9-神通数据库) 调整 openGauss 项目脚本（含 Quartz）后导入
-* 其它数据库、后续表结构变更，可参考 [`sql/tools`](sql/tools/README.md) 的转换工具及 [《表结构变更（版本升级）》](https://cloud.iocoder.cn/sql-update/#_3-数据库转换)，转换后仍需按实际数据库调整、测试
+<!-- * 数据库脚本：[`sql`](sql/) 目录提供 MySQL、Oracle、PostgreSQL、SQL Server、达梦、人大金仓、openGauss、瀚高、OceanBase 的项目初始化脚本（含 Quartz），优先使用对应目录；MariaDB、TiDB 直接使用 MySQL 脚本；GaussDB、MogDB、Vastbase G100 基于 openGauss 脚本导入，PolarDB PostgreSQL 版直接使用 PostgreSQL 脚本；神通需按 [文档](https://cloud.iocoder.cn/xinchuang-db/#_9-神通数据库) 调整 openGauss 项目脚本（含 Quartz）后导入 -->
+<!-- * 其它数据库、后续表结构变更，可参考 [`sql/tools`](sql/tools/README.md) 的转换工具及 [《表结构变更（版本升级）》](https://cloud.iocoder.cn/sql-update/#_3-数据库转换)，转换后仍需按实际数据库调整、测试 -->
 
 ##  🐳 项目关系
 
@@ -267,7 +267,7 @@
 
 ### 商城系统
 
-演示地址：<https://cloud.iocoder.cn/mall-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/mall-preview/> -->
 
 ![功能图](/.image/common/mall-feature.png)
 
@@ -285,13 +285,13 @@
 
 ### ERP 系统
 
-演示地址：<https://cloud.iocoder.cn/erp-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/erp-preview/> -->
 
 ![功能图](/.image/common/erp-feature.png)
 
 ### WMS 系统
 
-演示地址：<https://cloud.iocoder.cn/wms-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/wms-preview/> -->
 
 ![功能图](/.image/common/wms-feature.png)
 
@@ -299,13 +299,13 @@
 
 ### CRM 系统
 
-演示地址：<https://cloud.iocoder.cn/crm-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/crm-preview/> -->
 
 ![功能图](/.image/common/crm-feature.png)
 
 ### MES 系统
 
-演示地址：<https://cloud.iocoder.cn/mes-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/mes-preview/> -->
 
 ![功能图](/.image/common/mes-feature.png)
 
@@ -313,7 +313,7 @@
 
 ### HRM 人力资源管理系统
 
-演示地址：<https://cloud.iocoder.cn/hrm-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/hrm-preview/> -->
 
 ![功能图](/.image/common/hrm-feature.png)
 
@@ -321,7 +321,7 @@
 
 ### FMS 财务管理系统
 
-演示地址：<https://cloud.iocoder.cn/fms-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/fms-preview/> -->
 
 ![功能图](/.image/common/fms-feature.png)
 
@@ -329,7 +329,7 @@
 
 ### PMS 项目管理系统
 
-演示地址：<https://cloud.iocoder.cn/pms-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/pms-preview/> -->
 
 ![功能图](/.image/common/pms-feature.png)
 
@@ -337,7 +337,7 @@
 
 ### OA 协同办公
 
-演示地址：<https://cloud.iocoder.cn/oa-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/oa-preview/> -->
 
 ![功能图](/.image/common/oa-feature.png)
 
@@ -345,7 +345,7 @@
 
 ### AI 大模型
 
-演示地址：<https://cloud.iocoder.cn/ai-preview/>
+<!-- 演示地址：<https://cloud.iocoder.cn/ai-preview/> -->
 
 ![功能图](/.image/common/ai-feature.png)
 
@@ -353,7 +353,7 @@
 
 ### IoT 物联网
 
-演示地址：<https://cloud.iocoder.cn/iot/build>
+<!-- 演示地址：<https://cloud.iocoder.cn/iot/build> -->
 
 ![功能图](/.image/common/iot-feature.png)
 
@@ -361,9 +361,9 @@
 
 ### IM 即时通讯
 
-演示地址（Cloud）：<https://cloud.iocoder.cn/im-preview/>
+<!-- 演示地址（Cloud）：<https://cloud.iocoder.cn/im-preview/> -->
 
-演示地址（Vue3 + Element Plus）：<http://dashboard-vue3.yudao.iocoder.cn>
+<!-- 演示地址（Vue3 + Element Plus）：<http://dashboard-vue3.yudao.iocoder.cn> -->
 
 
 ![功能图](/.image/common/im-feature.png)
@@ -406,28 +406,28 @@
 | 框架                                                                                          | 说明               | 版本             | 学习指南                                                                |
 |---------------------------------------------------------------------------------------------|------------------|----------------|---------------------------------------------------------------------|
 | [Spring Cloud Alibaba](https://github.com/alibaba/spring-cloud-alibaba)                     | 微服务框架            | 2025.0.0.0     | [文档](https://github.com/YunaiV/SpringBoot-Labs)                     |
-| [Nacos](https://github.com/alibaba/nacos)                                                   | 配置中心 & 注册中心      | 3.0.3          | [文档](https://www.iocoder.cn/categories/Nacos/?yudao)                |
-| [RocketMQ](https://github.com/apache/rocketmq)                                              | 消息队列             | 5.3.1          | [文档](https://www.iocoder.cn/categories/RocketMQ/?yudao)             |
-| [Sentinel](https://github.com/alibaba/sentinel)                                             | 服务保障             | 1.8.9          | [文档](https://www.iocoder.cn/categories/Sentinel/?yudao)             |
-| [XXL Job](https://github.com/xuxueli/xxl-job)                                               | 定时任务             | 2.4.0          | [文档](https://www.iocoder.cn/XXL-JOB/good-collection/?yudao)         |
-| [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)                | 服务网关             | 4.3.3          | [文档](https://www.iocoder.cn/categories/Spring-Cloud-Gateway/?yudao) |
-| [Seata](https://github.com/seata/seata)                                                     | 分布式事务            | 2.5.0          | [文档](https://www.iocoder.cn/categories/Seata/?yudao)                |
+| [Nacos](https://github.com/alibaba/nacos)                                                   | 配置中心 & 注册中心      | 3.0.3          | [文档](https://example.invalid/categories/Nacos/?yudao)                |
+| [RocketMQ](https://github.com/apache/rocketmq)                                              | 消息队列             | 5.3.1          | [文档](https://example.invalid/categories/RocketMQ/?yudao)             |
+| [Sentinel](https://github.com/alibaba/sentinel)                                             | 服务保障             | 1.8.9          | [文档](https://example.invalid/categories/Sentinel/?yudao)             |
+| [XXL Job](https://github.com/xuxueli/xxl-job)                                               | 定时任务             | 2.4.0          | [文档](https://example.invalid/XXL-JOB/good-collection/?yudao)         |
+| [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)                | 服务网关             | 4.3.3          | [文档](https://example.invalid/categories/Spring-Cloud-Gateway/?yudao) |
+| [Seata](https://github.com/seata/seata)                                                     | 分布式事务            | 2.5.0          | [文档](https://example.invalid/categories/Seata/?yudao)                |
 | [MySQL](https://www.mysql.com/cn/)                                                          | 数据库服务器           | 5.7 / 8.0+     |                                                                     |
-| [Druid](https://github.com/alibaba/druid)                                                   | JDBC 连接池、监控组件    | 1.2.28         | [文档](http://www.iocoder.cn/Spring-Boot/datasource-pool/?yudao)      |
-| [MyBatis Plus](https://mp.baomidou.com/)                                                    | MyBatis 增强工具包    | 3.5.16         | [文档](http://www.iocoder.cn/Spring-Boot/MyBatis/?yudao)              |
-| [Dynamic Datasource](https://dynamic-datasource.com/)                                       | 动态数据源            | 4.5.0          | [文档](http://www.iocoder.cn/Spring-Boot/datasource-pool/?yudao)      |
+| [Druid](https://github.com/alibaba/druid)                                                   | JDBC 连接池、监控组件    | 1.2.28         | [文档](http://example.invalid/Spring-Boot/datasource-pool/?yudao)      |
+| [MyBatis Plus](https://mp.baomidou.com/)                                                    | MyBatis 增强工具包    | 3.5.16         | [文档](http://example.invalid/Spring-Boot/MyBatis/?yudao)              |
+| [Dynamic Datasource](https://dynamic-datasource.com/)                                       | 动态数据源            | 4.5.0          | [文档](http://example.invalid/Spring-Boot/datasource-pool/?yudao)      |
 | [Redis](https://redis.io/)                                                                  | key-value 数据库    | 5.0 / 6.0 /7.0 |                                                                     |
-| [Redisson](https://github.com/redisson/redisson)                                            | Redis 客户端        | 4.6.1          | [文档](http://www.iocoder.cn/Spring-Boot/Redis/?yudao)                |
-| [Spring MVC](https://github.com/spring-projects/spring-framework/tree/master/spring-webmvc) | MVC 框架           | 6.2.19         | [文档](http://www.iocoder.cn/SpringMVC/MVC/?yudao)                    |
-| [Spring Security](https://github.com/spring-projects/spring-security)                       | Spring 安全框架      | 6.5.11         | [文档](http://www.iocoder.cn/Spring-Boot/Spring-Security/?yudao)      |
-| [Hibernate Validator](https://github.com/hibernate/hibernate-validator)                     | 参数校验组件           | 8.0.3          | [文档](http://www.iocoder.cn/Spring-Boot/Validation/?yudao)           |
-| [Flowable](https://github.com/flowable/flowable-engine)                                     | 工作流引擎            | 8.0.0          | [文档](https://doc.iocoder.cn/bpm/)                                   |
-| [Knife4j](https://gitee.com/xiaoym/knife4j)                                                 | Swagger 增强 UI 实现 | 4.5.0          | [文档](http://www.iocoder.cn/Spring-Boot/Swagger/?yudao)              |
-| [SkyWalking](https://skywalking.apache.org/)                                                | 分布式应用追踪系统        | 9.6.0          | [文档](http://www.iocoder.cn/Spring-Boot/SkyWalking/?yudao)           |
-| [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin)                       | Spring Boot 监控平台 | 3.5.9          | [文档](http://www.iocoder.cn/Spring-Boot/Admin/?yudao)                |
+| [Redisson](https://github.com/redisson/redisson)                                            | Redis 客户端        | 4.6.1          | [文档](http://example.invalid/Spring-Boot/Redis/?yudao)                |
+| [Spring MVC](https://github.com/spring-projects/spring-framework/tree/master/spring-webmvc) | MVC 框架           | 6.2.19         | [文档](http://example.invalid/SpringMVC/MVC/?yudao)                    |
+| [Spring Security](https://github.com/spring-projects/spring-security)                       | Spring 安全框架      | 6.5.11         | [文档](http://example.invalid/Spring-Boot/Spring-Security/?yudao)      |
+| [Hibernate Validator](https://github.com/hibernate/hibernate-validator)                     | 参数校验组件           | 8.0.3          | [文档](http://example.invalid/Spring-Boot/Validation/?yudao)           |
+| [Flowable](https://github.com/flowable/flowable-engine)                                     | 工作流引擎            | 8.0.0          | [文档](https://example.invalid/bpm/)                                   |
+| [Knife4j](https://gitee.com/xiaoym/knife4j)                                                 | Swagger 增强 UI 实现 | 4.5.0          | [文档](http://example.invalid/Spring-Boot/Swagger/?yudao)              |
+| [SkyWalking](https://skywalking.apache.org/)                                                | 分布式应用追踪系统        | 9.6.0          | [文档](http://example.invalid/Spring-Boot/SkyWalking/?yudao)           |
+| [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin)                       | Spring Boot 监控平台 | 3.5.9          | [文档](http://example.invalid/Spring-Boot/Admin/?yudao)                |
 | [Jackson](https://github.com/FasterXML/jackson)                                             | JSON 工具库         | 2.21.4         |                                                                     |
-| [MapStruct](https://mapstruct.org/)                                                         | Java Bean 转换     | 1.6.3          | [文档](http://www.iocoder.cn/Spring-Boot/MapStruct/?yudao)            |
-| [Lombok](https://projectlombok.org/)                                                        | 消除冗长的 Java 代码    | 1.18.46        | [文档](http://www.iocoder.cn/Spring-Boot/Lombok/?yudao)               |
+| [MapStruct](https://mapstruct.org/)                                                         | Java Bean 转换     | 1.6.3          | [文档](http://example.invalid/Spring-Boot/MapStruct/?yudao)            |
+| [Lombok](https://projectlombok.org/)                                                        | 消除冗长的 Java 代码    | 1.18.46        | [文档](http://example.invalid/Spring-Boot/Lombok/?yudao)               |
 | [JUnit](https://junit.org/junit5/)                                                          | Java 单元测试框架      | 5.12.2         | -                                                                   |
 | [Mockito](https://github.com/mockito/mockito)                                               | Java Mock 框架     | 5.17.0         | -                                                                   |
 

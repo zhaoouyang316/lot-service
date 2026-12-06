@@ -40,7 +40,7 @@ public class OaMeetingRoomBookingRespVO {
     @Schema(description = "申请备注", example = "请提前安排会议室")
     private String remark;
 
-    @Schema(description = "附件地址列表", example = "[\"https://www.iocoder.cn/meeting.pdf\"]")
+    @Schema(description = "附件地址列表", example = "[\"https://example.invalid/meeting.pdf\"]")
     private List<String> fileUrls;
 
     @Schema(description = "申请单号", example = "HY20260914000001", requiredMode = Schema.RequiredMode.REQUIRED)

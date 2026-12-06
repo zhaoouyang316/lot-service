@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
              xmlns:flowable="http://flowable.org/bpmn"
-             targetNamespace="http://www.yudao.iocoder.cn/bpm">
+             targetNamespace="http://example.invalid/bpm">
     <!-- 表单字段权限：1 只读、2 可编辑、3 隐藏；发起人节点、审批节点配置不同的权限，用于区分权限来源 -->
     <process id="formPermission" name="表单字段权限" isExecutable="true">
         <startEvent id="start"/>

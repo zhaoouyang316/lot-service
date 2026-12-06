@@ -28,7 +28,7 @@ public class OaMeetingRoomRespVO {
     @Schema(description = "可用状态", example = "0", requiredMode = Schema.RequiredMode.REQUIRED)
     private Integer status;
 
-    @Schema(description = "会议室图片", example = "https://www.iocoder.cn/meeting-room.jpg")
+    @Schema(description = "会议室图片", example = "https://example.invalid/meeting-room.jpg")
     private String picUrl;
 
     @Schema(description = "坐席数", example = "8")
@@ -55,7 +55,7 @@ public class OaMeetingRoomRespVO {
     @Schema(description = "备注", example = "请提前安排会议室")
     private String remark;
 
-    @Schema(description = "附件地址列表", example = "[\"https://www.iocoder.cn/meeting.pdf\"]")
+    @Schema(description = "附件地址列表", example = "[\"https://example.invalid/meeting.pdf\"]")
     private List<String> fileUrls;
 
     @Schema(description = "负责人姓名", example = "芋艿")

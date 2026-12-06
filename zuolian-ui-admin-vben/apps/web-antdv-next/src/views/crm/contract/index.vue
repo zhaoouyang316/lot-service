@@ -156,11 +156,11 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【合同】合同管理、合同提醒"
-        url="https://doc.iocoder.cn/crm/contract/"
+        url="https://example.invalid/crm/contract/"
       />
       <DocAlert
         title="【通用】数据权限"
-        url="https://doc.iocoder.cn/crm/permission/"
+        url="https://example.invalid/crm/permission/"
       />
     </template>
 

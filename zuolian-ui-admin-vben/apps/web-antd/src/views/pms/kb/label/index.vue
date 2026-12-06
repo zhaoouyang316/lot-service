@@ -137,7 +137,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【PMS】文档与协作"
-        url="https://doc.iocoder.cn/pms/kb/document/"
+        url="https://example.invalid/pms/kb/document/"
       />
     </template>
     <Row :gutter="20" class="h-full">

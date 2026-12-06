@@ -104,7 +104,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【生产】安灯配置、安灯呼叫"
-        url="https://doc.iocoder.cn/mes/pro/andon/"
+        url="https://example.invalid/mes/pro/andon/"
       />
     </template>
     <FormModal @success="handleRefresh" />

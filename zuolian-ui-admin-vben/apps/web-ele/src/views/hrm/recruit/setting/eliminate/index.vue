@@ -92,7 +92,7 @@ onMounted(getReasonList);
     <template #doc>
       <DocAlert
         title="【招聘】招聘管理"
-        url="https://doc.iocoder.cn/hrm/recruit/"
+        url="https://example.invalid/hrm/recruit/"
       />
     </template>
     <Grid table-title="原因列表">

@@ -126,7 +126,7 @@ function openFormula(row: FmsBalanceSheetApi.BalanceSheetRow, asset: boolean) {
     <template #doc>
       <DocAlert
         title="【报表】财务报表"
-        url="https://doc.iocoder.cn/fms/report/"
+        url="https://example.invalid/fms/report/"
       />
     </template>
     <!-- 工具栏 -->

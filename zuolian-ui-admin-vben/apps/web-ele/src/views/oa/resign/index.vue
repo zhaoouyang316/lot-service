@@ -108,7 +108,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【流程】考勤、请假、加班、转正与离职"
-        url="https://doc.iocoder.cn/oa/attendance-application/"
+        url="https://example.invalid/oa/attendance-application/"
       />
     </template>
 

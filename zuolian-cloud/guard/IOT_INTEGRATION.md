@@ -104,9 +104,9 @@ reportId是检测会话标识，需在guard的检测任务/设备映射中保留
 
 ## 参考文档
 
-- https://cloud.iocoder.cn/iot/build/#_4-1-第一阶段-基础管理-必读
-- https://cloud.iocoder.cn/iot/protocol-mqtt/
-- https://cloud.iocoder.cn/iot/protocol-custom/
+<!-- - https://cloud.iocoder.cn/iot/build/#_4-1-第一阶段-基础管理-必读 -->
+<!-- - https://cloud.iocoder.cn/iot/protocol-mqtt/ -->
+<!-- - https://cloud.iocoder.cn/iot/protocol-custom/ -->
 - 本地《三方API.md》2.1、3.1和本次真实监测日志。
 
 

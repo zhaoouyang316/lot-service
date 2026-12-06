@@ -57,7 +57,7 @@ const [Grid] = useVbenVxeGrid({
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="工作流手册" url="https://doc.iocoder.cn/bpm/" />
+      <DocAlert title="工作流手册" url="https://example.invalid/bpm/" />
     </template>
 
     <Grid table-title="流程任务">

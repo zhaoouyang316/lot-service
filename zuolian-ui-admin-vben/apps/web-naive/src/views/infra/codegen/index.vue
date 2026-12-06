@@ -193,17 +193,17 @@ initDataSourceConfig();
     <template #doc>
       <DocAlert
         title="代码生成（单表）"
-        url="https://doc.iocoder.cn/new-feature/"
+        url="https://example.invalid/new-feature/"
       />
       <DocAlert
         title="代码生成（树表）"
-        url="https://doc.iocoder.cn/new-feature/tree/"
+        url="https://example.invalid/new-feature/tree/"
       />
       <DocAlert
         title="代码生成（主子表）"
-        url="https://doc.iocoder.cn/new-feature/master-sub/"
+        url="https://example.invalid/new-feature/master-sub/"
       />
-      <DocAlert title="单元测试" url="https://doc.iocoder.cn/unit-test/" />
+      <DocAlert title="单元测试" url="https://example.invalid/unit-test/" />
     </template>
 
     <ImportModal @success="handleRefresh" />

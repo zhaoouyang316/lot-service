@@ -74,15 +74,15 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="支付宝支付接入"
-        url="https://doc.iocoder.cn/pay/alipay-pay-demo/"
+        url="https://example.invalid/pay/alipay-pay-demo/"
       />
       <DocAlert
         title="微信公众号支付接入"
-        url="https://doc.iocoder.cn/pay/wx-pub-pay-demo/"
+        url="https://example.invalid/pay/wx-pub-pay-demo/"
       />
       <DocAlert
         title="微信小程序支付接入"
-        url="https://doc.iocoder.cn/pay/wx-lite-pay-demo/"
+        url="https://example.invalid/pay/wx-lite-pay-demo/"
       />
     </template>
     <DetailModal @success="handleRefresh" />

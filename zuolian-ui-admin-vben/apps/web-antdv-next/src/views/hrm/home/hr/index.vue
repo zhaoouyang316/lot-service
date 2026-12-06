@@ -66,7 +66,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【组织】工作台、组织架构"
-        url="https://doc.iocoder.cn/hrm/organization/"
+        url="https://example.invalid/hrm/organization/"
       />
     </template>
     <Spin :spinning="loading">

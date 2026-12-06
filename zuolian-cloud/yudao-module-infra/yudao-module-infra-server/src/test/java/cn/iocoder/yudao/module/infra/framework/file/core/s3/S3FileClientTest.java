@@ -31,7 +31,7 @@ public class S3FileClientTest {
     public void testPresignGetUrl_publicAccess_encodeUrlPath() {
         // 准备参数
         S3FileClientConfig config = new S3FileClientConfig();
-        config.setDomain("https://static.iocoder.cn");
+        config.setDomain("https://example.invalid");
         config.setEnablePublicAccess(true);
         S3FileClient client = new S3FileClient(0L, config);
 
@@ -39,22 +39,22 @@ public class S3FileClientTest {
         String result = client.presignGetUrl("avatar/中文 100%+文件.jpg", 300);
 
         // 断言
-        assertEquals("https://static.iocoder.cn/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg", result);
+        assertEquals("https://example.invalid/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg", result);
     }
 
     @Test
     public void testPresignGetUrl_publicAccess_decodeDomainUrl() {
         // 准备参数
         S3FileClientConfig config = new S3FileClientConfig();
-        config.setDomain("https://static.iocoder.cn");
+        config.setDomain("https://example.invalid");
         config.setEnablePublicAccess(true);
         S3FileClient client = new S3FileClient(0L, config);
 
         // 调用
-        String result = client.presignGetUrl("https://static.iocoder.cn/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg?token=1", 300);
+        String result = client.presignGetUrl("https://example.invalid/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg?token=1", 300);
 
         // 断言
-        assertEquals("https://static.iocoder.cn/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg", result);
+        assertEquals("https://example.invalid/avatar/%E4%B8%AD%E6%96%87%20100%25+%E6%96%87%E4%BB%B6.jpg", result);
     }
 
     @Test

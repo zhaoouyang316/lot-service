@@ -76,7 +76,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【PMS】项目模板"
-        url="https://doc.iocoder.cn/pms/pm/project/"
+        url="https://example.invalid/pms/pm/project/"
       />
     </template>
 

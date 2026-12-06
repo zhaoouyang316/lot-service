@@ -120,7 +120,7 @@ const StatusEnum = CommonStatusEnum;
     <template #doc>
       <DocAlert
         title="【仓库】库存盘点"
-        url="https://doc.iocoder.cn/mes/wm/stocktaking/"
+        url="https://example.invalid/mes/wm/stocktaking/"
       />
     </template>
 

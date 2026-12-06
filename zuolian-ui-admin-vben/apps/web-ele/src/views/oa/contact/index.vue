@@ -306,7 +306,7 @@ onMounted(() => {
     <template #doc>
       <DocAlert
         title="【协作】公告、讨论、通讯录与笔记"
-        url="https://doc.iocoder.cn/oa/collaboration/communication/"
+        url="https://example.invalid/oa/collaboration/communication/"
       />
     </template>
 

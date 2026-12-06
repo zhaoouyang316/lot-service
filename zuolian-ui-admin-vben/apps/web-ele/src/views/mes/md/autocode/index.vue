@@ -94,7 +94,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【基础】编码规则"
-        url="https://doc.iocoder.cn/mes/md/autocode/"
+        url="https://example.invalid/mes/md/autocode/"
       />
     </template>
 

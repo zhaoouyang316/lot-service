@@ -110,7 +110,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【营销】拼团活动"
-        url="https://doc.iocoder.cn/mall/promotion-combination/"
+        url="https://example.invalid/mall/promotion-combination/"
       />
     </template>
 

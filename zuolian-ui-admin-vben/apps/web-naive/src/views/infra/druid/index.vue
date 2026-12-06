@@ -24,10 +24,10 @@ onMounted(async () => {
 <template>
   <Page auto-content-height>
     <template #doc>
-      <DocAlert title="数据库 MyBatis" url="https://doc.iocoder.cn/mybatis/" />
+      <DocAlert title="数据库 MyBatis" url="https://example.invalid/mybatis/" />
       <DocAlert
         title="多数据源（读写分离）"
-        url="https://doc.iocoder.cn/dynamic-datasource/"
+        url="https://example.invalid/dynamic-datasource/"
       />
     </template>
 

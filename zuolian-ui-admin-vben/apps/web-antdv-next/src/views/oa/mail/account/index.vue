@@ -131,7 +131,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【办公】企业邮箱"
-        url="https://doc.iocoder.cn/oa/mail/"
+        url="https://example.invalid/oa/mail/"
       />
     </template>
     <FormModal @success="handleRefresh" />

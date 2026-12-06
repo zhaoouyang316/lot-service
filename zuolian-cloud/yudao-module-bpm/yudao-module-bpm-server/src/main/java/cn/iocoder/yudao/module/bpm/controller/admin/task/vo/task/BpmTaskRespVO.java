@@ -35,10 +35,10 @@ public class BpmTaskRespVO {
     @Schema(description = "审批理由", requiredMode = Schema.RequiredMode.REQUIRED, example = "2")
     private String reason;
 
-    @Schema(description = "签名", example = "https://www.iocoder.cn/sign.png")
+    @Schema(description = "签名", example = "https://example.invalid/sign.png")
     private String signPicUrl;
 
-    @Schema(description = "附件", example = "[https://test.yudao.iocoder.cn/20260609/test.txt]")
+    @Schema(description = "附件", example = "[https://example.invalid/20260609/test.txt]")
     private List<String> attachments;
 
     @Schema(description = "任务负责人编号", requiredMode = Schema.RequiredMode.NOT_REQUIRED, example = "2048")

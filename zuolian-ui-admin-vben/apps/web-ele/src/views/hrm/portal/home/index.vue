@@ -79,7 +79,7 @@ onActivated(async () => {
   <Page v-if="accessible">
     <DocAlert
       title="【员工】员工管理"
-      url="https://doc.iocoder.cn/hrm/employee/"
+      url="https://example.invalid/hrm/employee/"
     />
     <div v-loading="loading">
       <ElRow :gutter="16" align="top">

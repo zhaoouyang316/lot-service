@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
              xmlns:flowable="http://flowable.org/bpmn"
-             targetNamespace="http://www.yudao.iocoder.cn/bpm">
+             targetNamespace="http://example.invalid/bpm">
     <process id="simpleApprove" name="简单审批" isExecutable="true">
         <startEvent id="start"/>
         <sequenceFlow id="flow-start" sourceRef="start" targetRef="approve"/>

@@ -70,7 +70,7 @@ const [Grid] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【薪资】月度工资、工资条"
-        url="https://doc.iocoder.cn/hrm/salary/payroll/"
+        url="https://example.invalid/hrm/salary/payroll/"
       />
     </template>
     <Grid table-title="历史工资表">

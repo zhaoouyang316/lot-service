@@ -140,7 +140,7 @@ const [Grid, gridApi] = useVbenVxeGrid({
     <template #doc>
       <DocAlert
         title="【质量】待检任务、检验结果、缺陷记录"
-        url="https://doc.iocoder.cn/mes/qc/pending-inspect/"
+        url="https://example.invalid/mes/qc/pending-inspect/"
       />
     </template>
 
