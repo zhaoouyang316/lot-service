@@ -1,0 +1,25 @@
+# [IOT-DEPLOY] Copy to your chosen external config path, never commit real values.
+# The launcher loads IOT_GUARD_CONFIG, default ./.iot-guard-local.properties.
+spring.datasource.dynamic.datasource.master.url=${IOT_GUARD_MYSQL_URL}
+spring.datasource.dynamic.datasource.master.username=${IOT_GUARD_MYSQL_USERNAME}
+spring.datasource.dynamic.datasource.master.password=${IOT_GUARD_MYSQL_PASSWORD}
+spring.datasource.dynamic.datasource.master.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.dynamic.datasource.tdengine.url=${IOT_GUARD_TDENGINE_URL}
+spring.datasource.dynamic.datasource.tdengine.username=${IOT_GUARD_TDENGINE_USERNAME}
+spring.datasource.dynamic.datasource.tdengine.password=${IOT_GUARD_TDENGINE_PASSWORD}
+spring.datasource.dynamic.datasource.tdengine.driver-class-name=com.taosdata.jdbc.ws.WebSocketDriver
+spring.data.redis.host=${IOT_GUARD_REDIS_HOST}
+spring.data.redis.port=${IOT_GUARD_REDIS_PORT:6379}
+spring.data.redis.password=${IOT_GUARD_REDIS_PASSWORD}
+spring.data.redis.database=${IOT_GUARD_REDIS_DATABASE:0}
+# Existing encrypted connection passwords MUST use the same encryption key after cutover.
+yudao.iot.third-party.encryption-key=${IOT_GUARD_DEVICE_ENCRYPTION_KEY}
+# Legacy supplier config names retained for the current adapter implementation.
+guard.zhongwuyun.http.base-url=${IOT_GUARD_SUPPLIER_URL}
+guard.zhongwuyun.http.app-key=${IOT_GUARD_SUPPLIER_APP_KEY}
+guard.zhongwuyun.http.app-secret=${IOT_GUARD_SUPPLIER_APP_SECRET}
+guard.zhongwuyun.http.allow-insecure-http=${IOT_GUARD_ALLOW_INSECURE_HTTP:false}
+guard.monitoring.signing-hypothesis=HMAC_SHA256_FIXED_PREFIX
+# Reuse the same Redis bus namespace/config and monitoring task keys during cutover.
+# If Guard uses a separate DB, configure guard.zhongwuyun.callback.jdbc-* explicitly.
+# Nacos config imports are intentionally not implicit; add explicit imports in your owned config if needed.

@@ -1,0 +1,14 @@
+# Direct URLs for standalone local development; cloud profile uses service discovery instead.
+spring:
+  cloud:
+    openfeign:
+      client:
+        config:
+          guardTokenClient:
+            url: ${GUARD_SYSTEM_URL:http://127.0.0.1:48081}
+          guardPermissionClient:
+            url: ${GUARD_SYSTEM_URL:http://127.0.0.1:48081}
+          guardAccessLogClient:
+            url: ${GUARD_INFRA_URL:http://127.0.0.1:48082}
+          guardErrorLogClient:
+            url: ${GUARD_INFRA_URL:http://127.0.0.1:48082}

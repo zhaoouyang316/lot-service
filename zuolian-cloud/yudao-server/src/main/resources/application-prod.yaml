@@ -1,0 +1,237 @@
+# ======================================================================
+# 生产环境配置（prod profile）—— yudao-server 单体启动
+# ----------------------------------------------------------------------
+# ⚠️ 当前为骨架：所有【服务器地址 / 账号密码 / 第三方密钥】按需求先沿用
+#    【本地开发环境】的值，正式上线前必须逐项替换（下方均以「TODO 生产」标注）。
+# 启动方式：java -jar yudao-server.jar --spring.profiles.active=prod
+# 安全建议：生产密钥（DB/Redis 密码、微信 secret、justauth secret）改用
+#           环境变量或外部化配置注入，勿长期硬编码在本文件。
+# 与 local 的差异（已按生产安全基线调整）：
+#   - yudao.security.mock-enable = false（生产禁止 mock 登录）
+#   - yudao.captcha.enable       = true （生产开启验证码）
+#   - yudao.access-log.enable    = true （生产开启访问日志/审计）
+#   - Mapper 日志级别 debug -> info（减少 I/O 与敏感数据落盘）
+# ======================================================================
+server:
+  port: 48080
+
+--- #################### 数据库相关配置 ####################
+spring:
+  autoconfigure:
+    # noinspection SpringBootApplicationYaml
+    exclude:
+      - org.springframework.ai.vectorstore.qdrant.autoconfigure.QdrantVectorStoreAutoConfiguration # 禁用 AI 模块的 Qdrant，手动创建
+      - org.springframework.ai.vectorstore.milvus.autoconfigure.MilvusVectorStoreAutoConfiguration # 禁用 AI 模块的 Milvus，手动创建
+  # 数据源配置项
+  datasource:
+    druid: # Druid 【监控】相关的全局配置
+      web-stat-filter:
+        enabled: true
+      stat-view-servlet:
+        enabled: true # TODO 生产：Druid 监控页建议关闭，或配置强口令 + IP 白名单
+        allow: # TODO 生产：务必配置访问白名单（不填 = 允许所有，存在风险）
+        url-pattern: /druid/*
+        login-username: # TODO 生产：必须设置监控台账号
+        login-password: # TODO 生产：必须设置监控台密码
+      filter:
+        stat:
+          enabled: true
+          log-slow-sql: true # 慢 SQL 记录
+          slow-sql-millis: 100
+          merge-sql: true
+        wall:
+          config:
+            multi-statement-allow: true
+    dynamic: # 多数据源配置
+      druid: # Druid 【连接池】相关的全局配置
+        initial-size: 1 # 初始连接数
+        min-idle: 1 # 最小连接池数量
+        max-active: 20 # 最大连接池数量
+        max-wait: 60000 # 获取连接等待超时的时间，单位：毫秒（1 分钟）
+        time-between-eviction-runs-millis: 60000 # 间隔多久检测一次空闲连接，单位：毫秒（1 分钟）
+        min-evictable-idle-time-millis: 600000 # 连接池中最小生存时间，单位：毫秒（10 分钟）
+        max-evictable-idle-time-millis: 1800000 # 连接池中最大生存时间，单位：毫秒（30 分钟）
+        validation-query: SELECT 1 FROM DUAL # 检测连接是否有效
+        test-while-idle: true
+        test-on-borrow: false
+        test-on-return: false
+        pool-prepared-statements: true # 是否开启 PreparedStatement 缓存
+        max-pool-prepared-statement-per-connection-size: 20 # 每个连接缓存的 PreparedStatement 数量
+      primary: master
+      datasource:
+        master:
+          url: jdbc:mysql://192.168.11.243:3306/zuolian-cloud?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&nullCatalogMeansCurrent=true&rewriteBatchedStatements=true # TODO 生产：替换为生产 MySQL 地址/库名；生产建议启用 TLS（useSSL/sslMode）
+          username: root # TODO 生产：替换为生产账号
+          password: 'REPLACE_ME' # TODO 生产：替换为生产密码（建议环境变量注入）
+        slave: # 模拟从库，可根据生产读写分离实际调整
+          lazy: true # 开启懒加载，保证启动速度
+          url: jdbc:mysql://192.168.11.243:3306/zuolian-cloud?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&nullCatalogMeansCurrent=true # TODO 生产：替换为生产从库地址
+          username: root # TODO 生产
+          password: 'REPLACE_ME' # TODO 生产
+
+  # Redis 配置。Redisson 默认的配置足够使用，一般不需要进行调优
+  data:
+    redis:
+      host: 192.168.11.243 # TODO 生产：替换为生产 Redis 地址（当前=本地开发 Redis）
+      port: 6380 # TODO 生产
+      database: 15 # TODO 生产：确认库索引
+#      password: # TODO 生产：必须开启 Redis 密码
+
+--- #################### 定时任务相关配置 ####################
+
+xxl:
+  job:
+    enabled: false # 是否开启调度中心；生产若用 XXL-Job 则改 true 并配置 admin 地址
+    admin:
+      addresses: http://127.0.0.1:9090/xxl-job-admin # TODO 生产：替换为生产调度中心地址
+
+--- #################### 消息队列相关 ####################
+
+# rocketmq 配置项，对应 RocketMQProperties 配置类
+rocketmq:
+  name-server: 127.0.0.1:9876 # TODO 生产：替换为生产 RocketMQ Namesrv
+
+spring:
+  # RabbitMQ 配置项，对应 RabbitProperties 配置类
+  rabbitmq:
+    host: 127.0.0.1 # TODO 生产：替换为生产 RabbitMQ 地址
+    port: 5672
+    username: rabbit # TODO 生产
+    password: REPLACE_ME # TODO 生产
+  # Kafka 配置项，对应 KafkaProperties 配置类
+  kafka:
+    bootstrap-servers: 127.0.0.1:9092 # TODO 生产：替换为生产 Kafka Broker 地址
+
+--- #################### 服务保障相关配置 ####################
+
+# Lock4j 配置项
+lock4j:
+  acquire-timeout: 3000 # 获取分布式锁超时时间，默认为 3000 毫秒
+  expire: 30000 # 分布式锁的超时时间，默认为 30000 毫秒
+
+--- #################### 监控相关配置 ####################
+
+# Actuator 监控端点的配置项
+management:
+  endpoints:
+    web:
+      base-path: /actuator
+      exposure:
+        include: '*' # TODO 生产：建议收敛为 health,info,metrics,prometheus，避免端点全部暴露
+
+# Spring Boot Admin 配置项
+spring:
+  boot:
+    admin:
+      client:
+        url: http://127.0.0.1:${server.port}/${spring.boot.admin.context-path} # TODO 生产：替换为生产 Admin Server 地址
+        instance:
+          service-host-type: IP # 注册实例时，优先使用 IP
+        username: admin # TODO 生产
+        password: REPLACE_ME # TODO 生产
+      context-path: /admin
+
+# 日志文件配置
+logging:
+  file:
+    name: ${user.home}/logs/${spring.application.name}.log # 日志文件名，全路径
+  level:
+    # 生产：Mapper 日志已由 debug 调整为 info，减少 I/O 与敏感数据落盘
+    cn.iocoder.yudao.module.bpm.dal.mysql: info
+    cn.iocoder.yudao.module.infra.dal.mysql: info
+    cn.iocoder.yudao.module.infra.dal.mysql.logger.ApiErrorLogMapper: INFO # 避免和 GlobalExceptionHandler 重复打印
+    cn.iocoder.yudao.module.infra.dal.mysql.job.JobLogMapper: INFO
+    cn.iocoder.yudao.module.infra.dal.mysql.file.FileConfigMapper: INFO
+    cn.iocoder.yudao.module.pay.dal.mysql: info
+    cn.iocoder.yudao.module.pay.dal.mysql.notify.PayNotifyTaskMapper: INFO
+    cn.iocoder.yudao.module.system.dal.mysql: info
+    cn.iocoder.yudao.module.system.dal.mysql.sms.SmsChannelMapper: INFO
+    cn.iocoder.yudao.module.tool.dal.mysql: info
+    cn.iocoder.yudao.module.member.dal.mysql: info
+    cn.iocoder.yudao.module.trade.dal.mysql: info
+    cn.iocoder.yudao.module.promotion.dal.mysql: info
+    cn.iocoder.yudao.module.statistics.dal.mysql: info
+    cn.iocoder.yudao.module.crm.dal.mysql: info
+    cn.iocoder.yudao.module.erp.dal.mysql: info
+    cn.iocoder.yudao.module.iot.dal.mysql: info
+    cn.iocoder.yudao.module.iot.dal.tdengine: INFO
+    cn.iocoder.yudao.module.ai.dal.mysql: info
+    cn.iocoder.yudao.module.im.dal.mysql: info
+    org.springframework.context.support.PostProcessorRegistrationDelegate: ERROR # Spring Boot 3.X 存在部分错误的 WARN 提示，先禁用
+
+debug: false
+
+--- #################### 微信公众号、小程序相关配置 ####################
+wx:
+  mp: # 公众号配置
+    app-id: wx5b23ba7a5589ecbb # TODO 生产：替换为生产公众号 appid
+    secret: REPLACE_ME # TODO 生产：替换为生产 secret（环境变量注入）
+    config-storage:
+      type: RedisTemplate # 采用 RedisTemplate 操作 Redis，会自动从 Spring 中获取
+      key-prefix: wx # Redis Key 的前缀
+      http-client-type: HttpComponents # 采用 HttpComponents（HttpClient 5）
+  miniapp: # 小程序配置
+    appid: wxc4598c446f8a9cb3 # TODO 生产：替换为生产小程序 appid
+    secret: REPLACE_ME # TODO 生产：替换为生产 secret（环境变量注入）
+    config-storage:
+      type: RedisTemplate
+      key-prefix: wa # Redis Key 的前缀
+      http-client-type: HttpComponents
+
+--- #################### 芋道相关配置 ####################
+
+# 芋道配置项，设置当前项目所有自定义的配置
+yudao:
+  captcha:
+    enable: true # 生产开启图片验证码（与 local 不同）
+  security:
+    mock-enable: false # 生产必须关闭 mock 登录（与 local 不同）
+  pay:
+    order-notify-url: http://yunai.natapp1.cc/admin-api/pay/notify/order # TODO 生产：替换为生产【支付】回调域名
+    refund-notify-url: http://yunai.natapp1.cc/admin-api/pay/notify/refund # TODO 生产：替换为生产【退款】回调域名
+    transfer-notify-url: http://yunai.natapp1.cc/admin-api/pay/notify/transfer # TODO 生产：替换为生产【转账】回调域名
+  access-log: # 访问日志的配置项
+    enable: true # 生产开启访问日志/审计（与 local 不同）
+  demo: false # 关闭演示模式
+  wxa-code:
+    env-version: develop # TODO 生产：替换为生产 appid 后改为 release（当前沿用本地测试号，故保留 develop）
+  wxa-subscribe-message:
+    miniprogram-state: developer # TODO 生产：替换为生产 appid 后改为 formal
+  tencent-lbs-key: x # TODO 生产：替换为生产 QQ 地图密钥
+
+justauth:
+  enabled: true
+  type:
+    DINGTALK_V2: # 钉钉（新版登录）
+      client-id: dingvrnreaje3yqvzhxg # TODO 生产
+      client-secret: REPLACE_ME # TODO 生产（环境变量注入）
+      ignore-check-redirect-uri: true
+    WECHAT_ENTERPRISE: # 企业微信
+      client-id: wwd411c69a39ad2e54 # TODO 生产
+      client-secret: REPLACE_ME # TODO 生产
+      agent-id: 1000004
+      ignore-check-redirect-uri: true
+    # noinspection SpringBootApplicationYaml
+    WECHAT_MINI_PROGRAM: # 微信小程序
+      client-id: ${wx.miniapp.appid}
+      client-secret: ${wx.miniapp.secret}
+      ignore-check-redirect-uri: true
+      ignore-check-state: true # 微信小程序不使用 state，不校验
+    WECHAT_MP: # 微信公众号
+      client-id: ${wx.mp.app-id}
+      client-secret: ${wx.mp.secret}
+      ignore-check-redirect-uri: true
+    ALIPAY: # 支付宝小程序
+      client-id: xx # TODO 生产
+      client-secret: xx # TODO 生产
+      alipay-public-key: xx # TODO 生产
+      ignore-check-redirect-uri: true
+      ignore-check-state: true
+  cache:
+    type: REDIS
+    prefix: 'social_auth_state:' # 缓存前缀
+    timeout: 24h # 超时时长
+
+--- #################### iot相关配置 ####################
+pf4j:
+  pluginsDir: ../plugins

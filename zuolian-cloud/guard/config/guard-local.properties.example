@@ -1,0 +1,11 @@
+# Copy outside version control; do not put real credentials in this example.
+# For local development copy to repository-root .guard-local.properties.
+guard.zhongwuyun.connectivity-enabled=false
+guard.zhongwuyun.http.base-url=http://healthtest.woosleep.cn/
+guard.zhongwuyun.http.allow-insecure-http=true
+guard.zhongwuyun.http.app-key=REPLACE_LOCALLY
+guard.zhongwuyun.http.app-secret=REPLACE_LOCALLY
+guard.zhongwuyun.mqtt.enabled=false
+guard.zhongwuyun.mqtt.broker-uri=tcp://120.26.22.159:1883
+guard.zhongwuyun.mqtt.username=REPLACE_LOCALLY
+guard.zhongwuyun.mqtt.password=REPLACE_LOCALLY

@@ -1,0 +1,58 @@
+services:
+  tdengine-retention:
+    image: python:3.12-alpine
+    restart: "no"
+    environment:
+      TDENGINE_REST_URL: ${TDENGINE_REST_URL:-http://tdengine:6041/rest/sql}
+      TDENGINE_USER: ${TDENGINE_USER:-root}
+      TDENGINE_PASSWORD: ${TDENGINE_PASSWORD:?Set TDENGINE_PASSWORD for the target TDengine instance}
+    volumes:
+      - ./retention.sql:/retention.sql:ro
+    entrypoint:
+      - python
+      - -c
+      - |
+        import base64
+        import json
+        import os
+        import time
+        from pathlib import Path
+        from urllib.error import URLError
+        from urllib.request import Request, urlopen
+
+        url = os.environ["TDENGINE_REST_URL"]
+        credentials = os.environ["TDENGINE_USER"] + ":" + os.environ["TDENGINE_PASSWORD"]
+        auth = base64.b64encode(credentials.encode()).decode()
+
+        def execute(sql):
+            request = Request(url, data=sql.encode(),
+                              headers={"Authorization": "Basic " + auth, "Content-Type": "text/plain"})
+            with urlopen(request, timeout=8) as response:
+                result = json.load(response)
+            if result["code"] != 0:
+                raise RuntimeError("TDengine " + str(result["code"]) + ": " + result.get("desc", ""))
+            return result
+
+        for attempt in range(30):
+            try:
+                execute("SELECT SERVER_VERSION()")
+                break
+            except (URLError, TimeoutError, ConnectionError):
+                if attempt == 29:
+                    raise
+                time.sleep(2)
+
+        sql = "\n".join(line for line in Path("/retention.sql").read_text().splitlines()
+                        if not line.lstrip().startswith("--"))
+        for statement in sql.split(";"):
+            if statement.strip():
+                execute(statement.strip())
+
+        for attempt in range(10):
+            ddl = execute("SHOW CREATE DATABASE ruoyi_vue_pro")["data"][0][1]
+            if "KEEP 180d,180d,180d" in ddl:
+                print("ruoyi_vue_pro KEEP 180d verified")
+                break
+            time.sleep(1)
+        else:
+            raise RuntimeError("ruoyi_vue_pro retention verification failed")

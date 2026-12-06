@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' wss: https://example.invalid; media-src 'self' blob:; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>小享守护 · 语音通话</title>
+  <link rel="stylesheet" href="./call.css">
+  <script defer src="./livekit-client.umd.js"></script>
+  <script defer src="./call.js"></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">小享守护</span><span class="tag">语音连接测试</span></header>
+    <section class="call-card">
+      <div class="avatar" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6a6 6 0 0 0-6 6v12a6 6 0 0 0 12 0V12a6 6 0 0 0-6-6Z"/><path d="M12 22v2a12 12 0 0 0 24 0v-2M24 36v6M18 42h12"/></svg></div>
+      <h1>和家人，说说话</h1>
+      <p id="status" role="status" aria-live="polite">正在准备通话…</p>
+      <p id="duration" class="duration">双方接入后开始计时</p>
+      <button id="start" class="primary" disabled>开启麦克风并加入</button>
+      <div id="controls" class="controls" hidden>
+        <button id="mute" class="secondary" aria-pressed="false">关闭麦克风</button>
+        <button id="end" class="danger">结束通话</button>
+      </div>
+      <button id="play" class="secondary" hidden>点击开启对方声音</button>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+    <section class="invite" id="invite" hidden>
+      <div class="section-heading"><h2>邀请后台接听</h2><button id="copy">复制通话码</button></div>
+      <code id="room-code"></code>
+      <p>在后台「IM 即时通讯」左侧点击电话图标，输入通话码，再点击加入。</p>
+    </section>
+    <section class="diagnostics">
+      <div class="section-heading"><h2>连接检查</h2><button id="copy-log">复制日志</button></div>
+      <div class="check"><span>麦克风与 WebRTC</span><strong id="capability">检查中</strong></div>
+      <div class="check"><span>本地声音</span><strong id="mic">未开启</strong></div>
+      <div class="check"><span>对方声音</span><strong id="remote">等待接入</strong></div>
+      <details><summary>查看诊断日志</summary><pre id="log"></pre></details>
+    </section>
+    <footer>测试期间请保持页面在前台。建议双方使用耳机，避免回声。<br>本页面不录音；能否通话以真机双向声音测试为准。</footer>
+    <div id="audio" aria-hidden="true"></div>
+  </main>
+</body>
+</html>

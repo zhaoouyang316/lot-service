@@ -1,0 +1,11 @@
+{
+  "name": "guard-pass-api",
+  "uris": ["/v2-pass/guard", "/v2-pass/guard/*"],
+  "upstream": {
+    "type": "roundrobin",
+    "scheme": "http",
+    "nodes": {
+      "192.168.11.40:48080": 1
+    }
+  }
+}

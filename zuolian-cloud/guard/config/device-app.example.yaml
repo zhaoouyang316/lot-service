@@ -1,0 +1,27 @@
+# [IOT-DEPLOY] Import into selected host only AFTER manual schema migration.
+# No actual values committed. Use same external secret in Guard and IoT.
+guard:
+  device:
+    enabled: false
+    iot-service-key: ${GUARD_IOT_SERVICE_KEY:}
+    report-poll-ms: 5000
+    # WebSocket connection lifetime before forced re-auth reconnect (2026-11-10 default 30min;
+    # was a hard-coded 5min, which caused frequent reconnects on the mini-program home page).
+    ws-max-session-ms: 1800000
+    # Standalone Guard only; integrated/combined uses local API implementation.
+    # iot-url: http://your-iot-service:48091
+  zhongwuyun:
+    callback:
+      enabled: true
+yudao:
+  iot:
+    guard-service-key: ${GUARD_IOT_SERVICE_KEY:}
+
+spring:
+  cloud:
+    openfeign:
+      client:
+        config:
+          iot-server:
+            connectTimeout: 5000
+            readTimeout: 20000

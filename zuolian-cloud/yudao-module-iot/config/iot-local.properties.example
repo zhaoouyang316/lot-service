@@ -1,0 +1,21 @@
+# Copy to .iot-local.properties in the repository root (ignored by Git).
+# Alternatively set these environment variables before launching yudao-server.
+IOT_TDENGINE_URL=jdbc:TAOS-WS://192.168.11.243:6041/ruoyi_vue_pro?varcharAsString=true&enableAutoReconnect=true
+IOT_TDENGINE_USERNAME=root
+IOT_TDENGINE_PASSWORD=replace-with-your-private-password
+
+# 2026-11-10 demo MQTT realtime fanout: republish the realtime event onto EMQX topic
+# guard/realtime/v1/{deviceId} (QoS 0, best effort), parallel with Redis->guard->WebSocket.
+# The mini-program picks the transport via SHOPRO_GUARD_REALTIME_MQTT and subscribes
+# wss://<domain>/guard-mqtt/mqtt (443 -> APISIX /guard-mqtt/* -> EMQX 8083 /mqtt).
+# Topic family is disjoint from the Android OTA topics (thing/ota/*).
+# TEST env (192.168.11.243 EMQX 5.8.3, anonymous for demo):
+yudao.iot.emqx.publisher.enabled=true
+yudao.iot.emqx.publisher.broker-uri=tcp://192.168.11.243:1883
+
+# 2026-11-12 legacy Redis->guard->WebSocket fanout kill-switch (default true = behavior unchanged; the
+# test env disables it while the mini-program consumes the EMQX channel above; rollback = remove / true):
+# yudao.iot.realtime.redis-fanout.enabled=false
+# PRODUCTION: enable EMQX authentication + ACL FIRST, then point to the prod broker via env
+# vars (credentials never committed; keep them in server-local CREDENTIALS.txt):
+# yudao.iot.emqx.publisher.broker-uri=${EMQX_BROKER_URI}

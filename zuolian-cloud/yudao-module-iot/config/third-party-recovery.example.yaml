@@ -1,0 +1,12 @@
+# [IOT-DEPLOY] owner=iot-server; modes=integrated,standalone.
+# Optional overrides in the application's own configuration/Nacos. Defaults are already active.
+# No XXL-Job admin record or /infra/job entry is required for this lifecycle task.
+yudao:
+  iot:
+    third-party:
+      recovery:
+        enabled: true
+        scan-interval-seconds: 30
+        workers: 2
+        queue-capacity: 100
+        batch-size: 100

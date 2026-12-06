@@ -1,0 +1,9 @@
+# Merge into private .guard-local.properties AFTER importing guard/sql/mysql/guard_callback_inbox.sql.
+guard.zhongwuyun.callback.enabled=true
+# Supplier callbacks require only application/json; no login or callback token.
+
+# Monolith: reuse the application's DataSource, no extra database settings needed.
+# Standalone without a DataSource: set a Guard-owned database explicitly.
+# guard.zhongwuyun.callback.jdbc-url=jdbc:mysql://HOST:3306/GUARD_DB?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+# guard.zhongwuyun.callback.jdbc-username=${GUARD_CALLBACK_DB_USERNAME}
+# guard.zhongwuyun.callback.jdbc-password=${GUARD_CALLBACK_DB_PASSWORD}

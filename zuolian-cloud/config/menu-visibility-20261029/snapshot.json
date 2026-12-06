@@ -1,0 +1,121 @@
+[
+  {
+    "id": 148,
+    "name": "工作流程",
+    "path": "/bpm",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 194,
+    "name": "作者动态",
+    "path": "https://www.iocoder.cn",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 207,
+    "name": "报表管理",
+    "path": "/report",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 347,
+    "name": "Boot 开发文档",
+    "path": "https://doc.iocoder.cn/",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 348,
+    "name": "Cloud 开发文档",
+    "path": "https://cloud.iocoder.cn",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 480,
+    "name": "CRM 系统",
+    "path": "/crm",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 597,
+    "name": "ERP 系统",
+    "path": "/erp",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 791,
+    "name": "AI 大模型",
+    "path": "/ai",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 959,
+    "name": "MES 系统",
+    "path": "/mes",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 1348,
+    "name": "WMS 系统",
+    "path": "/wms",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 1476,
+    "name": "HRM 人力资源",
+    "path": "/hrm",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 1637,
+    "name": "CMS 内容管理",
+    "path": "/cms",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 1894,
+    "name": "FMS 财务管理",
+    "path": "/fms",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 8000,
+    "name": "PMS 项目管理",
+    "path": "/pms",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 8200,
+    "name": "OA 办公协同",
+    "path": "/oa",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 12940,
+    "name": "EAM 资产管理",
+    "path": "/eam",
+    "visible": 1,
+    "status": 0
+  },
+  {
+    "id": 1418,
+    "name": "IM 即时通讯",
+    "path": "/im",
+    "visible": 1,
+    "status": 0
+  }
+]

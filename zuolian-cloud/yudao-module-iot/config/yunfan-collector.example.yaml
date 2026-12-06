@@ -1,0 +1,62 @@
+# [IOT-DEPLOY] owner=iot-server; modes=integrated,standalone.
+# 云帆瑞达 FDV6-W MQTT 采集配置示例（方案②：deviceType=0 直连 + protocolType=yunfan）。
+# 复制到应用自身配置/Nacos，或经环境变量注入；默认 enabled=false（未配 broker 不启动，镜像 IotOtaProperties）。
+# 凭据外置（IOT-08）：password 由环境变量/本地配置注入，不入库、不提交、接口脱敏。
+# 单一执行权（IOT-13）：拆出 IoT 独立部署时，旧集成实例须停本采集器（同源开关 enabled，禁新旧双跑）。
+yudao:
+  iot:
+    yunfan:
+      enabled: true
+      mqtt:
+        # EMQX Broker 地址（测试环境匿名可留空 username/password；生产须先启用 EMQX 认证 + ACL）
+        broker-uri: tcp://192.168.11.243:1883
+        username: ${YUNFAN_MQTT_USERNAME:}
+        password: ${YUNFAN_MQTT_PASSWORD:}
+        # 上行通配订阅：单订阅覆盖全部云帆设备，IMEI 由采集器从 topic 解析后交 Registry 识别
+        subscribe-topic: /Radar60FL/+/sys/property/post
+        qos: 1
+        client-id-prefix: iot-yunfan-
+        connection-timeout-seconds: 5
+        keep-alive-interval-seconds: 20
+        retry-seconds: 15
+        # 下行 set/get topic 模板（%s=IMEI）。【待协议核对 IOT-17】仓库内无下行 topic 明确约定，
+        # 暂按上行 post 对称推定；联调须以厂商 FDV6-W 协议 V1.3 为准核对后再启用下行
+        set-topic-template: /Radar60FL/%s/sys/property/set
+        get-topic-template: /Radar60FL/%s/sys/property/get
+      collector:
+        tick-seconds: 3
+        lease-seconds: 30
+        lease-local-seconds: 25
+        offline-check-seconds: 30
+        queue-capacity: 500
+        drain-batch: 50
+        command-scan-seconds: 5
+      # 下行命令编排（阶段4）：状态/锁/队列外置 Redis + command_log 表（IOT-12）；超时不盲重试（IOT-14）
+      command:
+        timeout-seconds: 30        # SENT 无响应判超时；timeoutAt = sentAt + 本值
+        lock-buffer-seconds: 60    # 串行锁 TTL = timeout-seconds + 本值（覆盖整个 SENT 等待期）
+        drain-batch: 50            # 每 tick 从命令队列 drain 的最大条数
+        pending-grace-seconds: 10  # PENDING 超本值未发布则重新入队恢复（Redis 队列丢失/owner 曾宕机）
+      # 识别缓存 TTL（秒）：已知身份缓存 / 未知 IMEI 负缓存节流
+      known-cache-seconds: 60
+      negative-cache-seconds: 60
+      # QoS1 重投递去重窗口（秒）：相同原始报文短窗内抑制；合法重复读数间隔通常更大不受影响
+      dedup-seconds: 5
+      # 同设备跌倒告警冷却（秒，防刷屏；guard 阶段6 落库同口径）
+      alarm-cooldown-seconds: 60
+    # A 方案实时双发：复用全局 Redis 频道 + EMQX 共享 topic guard/realtime/v1/{deviceId}
+    # redis-fanout kill-switch 与中物云/维森链路同闸（默认 true；关闭仅跳过 Redis，EMQX 继续）
+    realtime:
+      redis-fanout:
+        enabled: true
+    # EMQX 实时发布器（A 方案共享 topic，与中物云/维森/Android OTA 复用同一发布器）
+    emqx:
+      publisher:
+        enabled: true
+        broker-uri: tcp://192.168.11.243:1883
+        topic-prefix: guard/realtime/v1
+
+# 生产环境（凭据永不提交，保留在 server-local CREDENTIALS.txt / 环境变量）：
+# yudao.iot.yunfan.mqtt.broker-uri=${YUNFAN_EMQX_BROKER_URI}
+# yudao.iot.yunfan.mqtt.username=${YUNFAN_MQTT_USERNAME}
+# yudao.iot.yunfan.mqtt.password=${YUNFAN_MQTT_PASSWORD}

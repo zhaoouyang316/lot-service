@@ -1,0 +1,46 @@
+spring:
+  application:
+    name: guard-server
+  profiles:
+    default: local
+  cloud:
+    nacos:
+      discovery:
+        enabled: false
+      config:
+        enabled: false
+        import-check:
+          enabled: false
+    openfeign:
+      client:
+        config:
+          default:
+            connectTimeout: 3000
+            readTimeout: 5000
+server:
+  port: ${GUARD_PORT:48090}
+yudao:
+  info:
+    base-package: cn.iocoder.yudao
+    version: 1.0.0
+  web:
+    admin-ui:
+      url: ${GUARD_ADMIN_UI_URL:http://localhost:80}
+  security:
+    mock-enable: false
+  access-log:
+    enable: false
+  swagger:
+    title: Guard API
+    description: Guard integration service
+    author: zuolian
+    version: 1.0.0
+    url: https://localhost
+    email: dev@localhost
+    license: Private
+    license-url: https://localhost
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

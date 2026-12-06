@@ -1,0 +1,22 @@
+# Merge into the application's private local/Nacos configuration; do not replace the full datasource map.
+yudao:
+  iot:
+    storage:
+      type: clickhouse
+
+spring:
+  datasource:
+    dynamic:
+      # Keep the existing MySQL master. ClickHouse stores telemetry, not relational business records.
+      datasource:
+        clickhouse:
+          type: com.zaxxer.hikari.HikariDataSource
+          driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+          url: ${IOT_CLICKHOUSE_URL}
+          username: ${IOT_CLICKHOUSE_USERNAME}
+          password: ${IOT_CLICKHOUSE_PASSWORD}
+          hikari:
+            auto-commit: true
+            maximum-pool-size: 8
+            minimum-idle: 1
+            connection-test-query: SELECT 1

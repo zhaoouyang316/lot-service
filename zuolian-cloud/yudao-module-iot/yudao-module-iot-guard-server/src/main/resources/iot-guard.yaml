@@ -1,0 +1,99 @@
+# [IOT-DEPLOY] This launcher reads iot-guard*, NOT either dependency's application*.
+spring:
+  application:
+    name: iot-guard-server
+  profiles:
+    default: local
+  main:
+    allow-bean-definition-overriding: false
+    allow-circular-references: false
+  config:
+    import:
+      - optional:file:${IOT_GUARD_CONFIG:./.iot-guard-local.properties}
+  cloud:
+    nacos:
+      discovery:
+        enabled: ${IOT_GUARD_NACOS_ENABLED:false}
+      config:
+        enabled: false
+        import-check:
+          enabled: false
+    openfeign:
+      client:
+        config:
+          default:
+            connectTimeout: 3000
+            readTimeout: 5000
+  datasource:
+    dynamic:
+      primary: master
+      strict: true
+  data:
+    redis:
+      repositories:
+        enabled: false
+  cache:
+    type: redis
+    redis:
+      time-to-live: 1h
+server:
+  port: ${IOT_GUARD_PORT:48092}
+iot-guard:
+  rpc:
+    system-url: ${IOT_GUARD_SYSTEM_URL:http://127.0.0.1:48081}
+    infra-url: ${IOT_GUARD_INFRA_URL:http://127.0.0.1:48082}
+guard:
+  zhongwuyun:
+    callback:
+      enabled: ${IOT_GUARD_CALLBACK_ENABLED:true}
+yudao:
+  info:
+    base-package: cn.iocoder.yudao
+    version: 1.0.0
+  security:
+    mock-enable: false
+  web:
+    admin-ui:
+      url: ${IOT_GUARD_ADMIN_UI_URL:http://localhost:5999}
+  tenant:
+    enable: true
+    ignore-urls:
+      - /app-api/guard/hub/** # [IOT-DEPLOY] 中控屏 hub 接口：X-Hub-Id 自证身份，租户由 IoT 设备行恢复、repo 显式租户谓词，与集成模式（yudao-server application.yaml）口径一致；guard.device.enabled 开启后生效
+  access-log:
+    enable: false
+  iot:
+    storage:
+      type: tdengine
+    message-bus:
+      type: redis
+    third-party:
+      raw-log-enabled: false
+  swagger:
+    title: IoT + Guard API
+    description: Device and guard deployment host
+    author: zuolian
+    version: 1.0.0
+    url: https://localhost
+    email: dev@localhost
+    license: Private
+    license-url: https://localhost
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: NONE
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+    banner: false
+  type-aliases-package: cn.iocoder.yudao.module.*.dal.dataobject
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+easy-trans:
+  is-enable-global: false
+xxl:
+  job:
+    enabled: false

@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="IoT + Guard 组合服务" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="yudao-module-iot-guard-server" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="cn.iocoder.yudao.iotguard.IotGuardServerApplication" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="VM_PARAMETERS" value="-Dfile.encoding=UTF-8" />
+    <shortenClasspath name="ARGS_FILE" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
