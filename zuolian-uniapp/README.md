@@ -9,7 +9,7 @@
 
 ## 🐶 新手必读
 
-* 演示地址：<https://doc.iocoder.cn/mall-preview/>
+<!-- * 演示地址：<https://doc.iocoder.cn/mall-preview/> -->
 * 启动文档：<https://doc.iocoder.cn/quick-start/>
 * 视频教程：<https://doc.iocoder.cn/video/>
 

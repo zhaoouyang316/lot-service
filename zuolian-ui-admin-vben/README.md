@@ -213,7 +213,7 @@
 
 ### 商城系统
 
-演示地址：<https://doc.iocoder.cn/mall-preview/>
+<!-- 演示地址：<https://doc.iocoder.cn/mall-preview/> -->
 
 ![功能图](/.gitee/image/common/mall-feature.png)
 
